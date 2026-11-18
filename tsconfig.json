@@ -1,0 +1,66 @@
+/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "preserve",
+    "paths": {
+      "ui-core": ["./dist/ui-core"],
+      "ui-mobile": ["./dist/ui-mobile"],
+      "ui-web": ["./dist/ui-web"]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/public-mobile/tsconfig.app.json"
+    },
+    {
+      "path": "./apps/public-mobile/tsconfig.spec.json"
+    },
+    {
+      "path": "./apps/provider-mobile/tsconfig.app.json"
+    },
+    {
+      "path": "./apps/provider-mobile/tsconfig.spec.json"
+    },
+    {
+      "path": "./apps/admin-web/tsconfig.app.json"
+    },
+    {
+      "path": "./apps/admin-web/tsconfig.spec.json"
+    },
+    {
+      "path": "./libs/ui-core/tsconfig.lib.json"
+    },
+    {
+      "path": "./libs/ui-core/tsconfig.spec.json"
+    },
+    {
+      "path": "./libs/ui-mobile/tsconfig.lib.json"
+    },
+    {
+      "path": "./libs/ui-mobile/tsconfig.spec.json"
+    },
+    {
+      "path": "./libs/ui-web/tsconfig.lib.json"
+    },
+    {
+      "path": "./libs/ui-web/tsconfig.spec.json"
+    }
+  ]
+}

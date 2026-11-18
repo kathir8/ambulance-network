@@ -1,0 +1,23 @@
+[WebServer] (node:8672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 1 worker
+
+(node:21912) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e-public\auth.spec.ts:16:1 › phone validation and unavailable API never pretend to send SMS (497ms)
+  ok  2 tests\e2e-public\auth.spec.ts:29:1 › shared mobile field sanitizes paste and native submit is disabled while pending (1.2s)
+  ok  3 tests\e2e-public\auth.spec.ts:49:1 › OTP paste, invalid code, cooldown, resend, verified session and expiry (5.5s)
+  ok  4 tests\e2e-public\auth.spec.ts:77:1 › expiry and retry limits keep emergency help available (1.9s)
+  ok  5 tests\e2e-public\auth.spec.ts:89:38 › auth screen layouts and accessibility: en (4.7s)
+  ok  6 tests\e2e-public\auth.spec.ts:89:38 › auth screen layouts and accessibility: ta (4.7s)
+  ok  7 tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help (611ms)
+  ok  8 tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry (324ms)
+  ok  9 tests\e2e-public\entry.spec.ts:25:1 › PUB-02 opens private login without making an OTP request automatically (322ms)
+  ok 10 tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch (270ms)
+  ok 11 tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help (289ms)
+  ok 12 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en (4.8s)
+  ok 13 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in ta (4.6s)
+  ok 14 tests\e2e-public\entry.spec.ts:82:1 › keyboard can select a language and activate Continue (300ms)
+
+  14 passed (31.5s)

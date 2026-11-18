@@ -1,0 +1,160 @@
+[WebServer] (node:6720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 19 tests using 1 worker
+
+(node:21640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e-public\auth.spec.ts:16:1 › phone validation and unavailable API never pretend to send SMS (603ms)
+  ok  2 tests\e2e-public\auth.spec.ts:29:1 › shared mobile field sanitizes paste and native submit is disabled while pending (1.3s)
+  ok  3 tests\e2e-public\auth.spec.ts:49:1 › OTP paste, invalid code, cooldown, resend, verified session and expiry (5.6s)
+  ok  4 tests\e2e-public\auth.spec.ts:77:1 › expiry and retry limits keep emergency help available (2.0s)
+  ok  5 tests\e2e-public\auth.spec.ts:89:38 › auth screen layouts and accessibility: en (5.8s)
+  ok  6 tests\e2e-public\auth.spec.ts:89:38 › auth screen layouts and accessibility: ta (6.2s)
+  ok  7 tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help (704ms)
+  ok  8 tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry (465ms)
+  ok  9 tests\e2e-public\entry.spec.ts:25:1 › PUB-02 opens private login without making an OTP request automatically (539ms)
+  ok 10 tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch (372ms)
+  ok 11 tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help (426ms)
+  ok 12 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en (6.3s)
+  ok 13 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in ta (6.5s)
+  ok 14 tests\e2e-public\entry.spec.ts:82:1 › keyboard can select a language and activate Continue (403ms)
+  ok 15 tests\e2e-public\journey.spec.ts:19:1 › PUB-05 requires a verified session, including direct destination access (591ms)
+  x  16 tests\e2e-public\journey.spec.ts:27:1 › PUB-05 preserves four distinct journey choices without submitting a booking (534ms)
+(node:22172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  17 tests\e2e-public\journey.spec.ts:49:1 › PUB-05 emergency component stays reachable offline and account is a blank destination (620ms)
+(node:12012) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  18 tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: en (630ms)
+(node:21212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  19 tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: ta (782ms)
+
+
+  1) tests\e2e-public\journey.spec.ts:27:1 › PUB-05 preserves four distinct journey choices without submitting a booking 
+
+    Error: locator.click: Error: strict mode violation: locator('button[type=submit]') resolved to 2 elements:
+        1) <button disabled anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByText('Requesting code…')
+        2) <button anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByRole('button', { name: 'Verify OTP' })
+
+    Call log:
+      - waiting for locator('button[type=submit]')
+
+
+      13 |   await expect(page).toHaveURL(/\/private\/otp$/);
+      14 |   await page.locator('.digits input').first().fill('123456');
+    > 15 |   await page.locator('button[type=submit]').click();
+         |                                             ^
+      16 |   await expect(page).toHaveURL(/\/private\/journey$/);
+      17 | }
+      18 |
+        at signIn (D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:15:45)
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:28:3
+
+    Error Context: test-results\journey-PUB-05-preserves-f-09401-ithout-submitting-a-booking\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\journey-PUB-05-preserves-f-09401-ithout-submitting-a-booking\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\journey-PUB-05-preserves-f-09401-ithout-submitting-a-booking\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests\e2e-public\journey.spec.ts:49:1 › PUB-05 emergency component stays reachable offline and account is a blank destination 
+
+    Error: locator.click: Error: strict mode violation: locator('button[type=submit]') resolved to 2 elements:
+        1) <button disabled anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByText('Requesting code…')
+        2) <button anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByRole('button', { name: 'Verify OTP' })
+
+    Call log:
+      - waiting for locator('button[type=submit]')
+
+
+      13 |   await expect(page).toHaveURL(/\/private\/otp$/);
+      14 |   await page.locator('.digits input').first().fill('123456');
+    > 15 |   await page.locator('button[type=submit]').click();
+         |                                             ^
+      16 |   await expect(page).toHaveURL(/\/private\/journey$/);
+      17 | }
+      18 |
+        at signIn (D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:15:45)
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:50:3
+
+    Error Context: test-results\journey-PUB-05-emergency-c-f4010-ount-is-a-blank-destination\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\journey-PUB-05-emergency-c-f4010-ount-is-a-blank-destination\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\journey-PUB-05-emergency-c-f4010-ount-is-a-blank-destination\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: en ─
+
+    Error: locator.click: Error: strict mode violation: locator('button[type=submit]') resolved to 2 elements:
+        1) <button disabled anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByText('Requesting code…')
+        2) <button anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByRole('button', { name: 'Verify OTP' })
+
+    Call log:
+      - waiting for locator('button[type=submit]')
+
+
+      13 |   await expect(page).toHaveURL(/\/private\/otp$/);
+      14 |   await page.locator('.digits input').first().fill('123456');
+    > 15 |   await page.locator('button[type=submit]').click();
+         |                                             ^
+      16 |   await expect(page).toHaveURL(/\/private\/journey$/);
+      17 | }
+      18 |
+        at signIn (D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:15:45)
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:60:3
+
+    Error Context: test-results\journey-PUB-05-layout-shared-controls-and-accessibility-en\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\journey-PUB-05-layout-shared-controls-and-accessibility-en\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\journey-PUB-05-layout-shared-controls-and-accessibility-en\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: ta ─
+
+    Error: locator.click: Error: strict mode violation: locator('button[type=submit]') resolved to 2 elements:
+        1) <button disabled anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByText('குறியீடு கோரப்படுகிறது…')
+        2) <button anbutton="" type="submit" class="primary" variant="primary" data-variant="primary" _nghost-ng-c3063117966="" _ngcontent-ng-c1146027746="">…</button> aka getByRole('button', { name: 'OTP சரிபார்க்கவும்' })
+
+    Call log:
+      - waiting for locator('button[type=submit]')
+
+
+      13 |   await expect(page).toHaveURL(/\/private\/otp$/);
+      14 |   await page.locator('.digits input').first().fill('123456');
+    > 15 |   await page.locator('button[type=submit]').click();
+         |                                             ^
+      16 |   await expect(page).toHaveURL(/\/private\/journey$/);
+      17 | }
+      18 |
+        at signIn (D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:15:45)
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\journey.spec.ts:60:3
+
+    Error Context: test-results\journey-PUB-05-layout-shared-controls-and-accessibility-ta\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\journey-PUB-05-layout-shared-controls-and-accessibility-ta\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\journey-PUB-05-layout-shared-controls-and-accessibility-ta\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    tests\e2e-public\journey.spec.ts:27:1 › PUB-05 preserves four distinct journey choices without submitting a booking 
+    tests\e2e-public\journey.spec.ts:49:1 › PUB-05 emergency component stays reachable offline and account is a blank destination 
+    tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: en ──
+    tests\e2e-public\journey.spec.ts:59:38 › PUB-05 layout, shared controls and accessibility: ta ──
+  15 passed (45.4s)

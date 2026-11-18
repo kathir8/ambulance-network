@@ -1,0 +1,9 @@
+:host { display:block; }
+label { font-size:14px; font-weight:600; }
+.phone-field { display:flex; gap:8px; align-items:center; margin-top:8px; padding:0 12px; height:56px; border-radius:var(--an-radius); background:var(--an-surface); box-shadow:0 2px 3px #00000008; }
+.phone-field:focus-within { outline:2px solid var(--an-link,#006367); }
+.country { display:flex; align-items:center; gap:6px; padding-right:12px; border-right:1px solid var(--an-border); font-size:14px; font-weight:600; white-space:nowrap; }.country svg { width:20px; }
+input { min-width:0; width:100%; border:0; outline:0; color:var(--an-field-text,#181c1d); font:inherit; font-size:14px; background:none; }
+input::placeholder { color:var(--an-placeholder,#59696a); opacity:1; }
+.error { margin:8px 0 0; font-size:12px; color:var(--an-error,#a51d22); line-height:1.5; }.error:empty { display:none; }
+@media(max-width:350px) { input { font-size:12px; } }

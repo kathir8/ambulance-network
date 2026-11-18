@@ -1,0 +1,37 @@
+
+> ambulance-network@0.0.0 build:public
+> ng build public-mobile --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-Z76PX5OQ.js    | main          | 436.40 kB |               110.49 kB
+chunk-BwKuaZ-X.js   | -             |  39.18 kB |                13.43 kB
+styles-IISSEXUR.css | styles        |  15.21 kB |                 3.35 kB
+chunk-4eimcmyn.js   | -             |   2.65 kB |                 1.04 kB
+chunk-TmdwHrdN.js   | -             | 727 bytes |               727 bytes
+
+                    | Initial total | 494.17 kB |               129.04 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-DzweTJg_.js   | p-CGPlqk2U    |   4.86 kB |                 1.95 kB
+chunk-Cy-1wlBl.js   | p-BAId-lif    |   1.65 kB |               751 bytes
+chunk-1WgjXSTw.js   | p-BmVRXR1y    | 933 bytes |               933 bytes
+chunk-DHEuqLDi.js   | p-CvJCRpUX    | 645 bytes |               645 bytes
+chunk-DGRLrb1P.js   | p-BjZLJLiN    | 482 bytes |               482 bytes
+chunk-DpIdanqx.js   | p-Cu22S_Bl    | 156 bytes |               156 bytes
+chunk-BnKg8aCI.js   | p-D7-vHX0A    | 135 bytes |               135 bytes
+chunk-4RGRIPWB.js   | p-D0YpjgON    | 127 bytes |               127 bytes
+chunk-6CEsxzFa.js   | p-BbKlaMtT    | 110 bytes |               110 bytes
+chunk-CuIZJSWm.js   | p-DJGnlsxd    | 102 bytes |               102 bytes
+
+Application bundle generation complete. [4.831 seconds] - 2026-11-18T04:22:03.918Z
+
+▲ [WARNING] apps/public-mobile/src/app/auth/auth.page.scss exceeded maximum budget. Budget 4.00 kB was not met by 1.37 kB with a total of 5.37 kB.
+
+
+▲ [WARNING] apps/public-mobile/src/app/entry/entry.page.scss exceeded maximum budget. Budget 4.00 kB was not met by 3.30 kB with a total of 7.30 kB.
+
+
+Output location: D:\kathir\namaste\ambulance-network\dist\public-mobile
+

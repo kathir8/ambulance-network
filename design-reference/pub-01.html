@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>PUB-01 — Splash / Language / Entry</title>
+<!-- Load Tailwind CSS v3 with forms and container queries -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind configuration for matching theme tokens -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              teal: '#057E83',
+              'teal-light': '#E9F5F5',
+              navy: '#10263B',
+              slate: '#5A6E7F',
+              border: '#E2ECEE',
+              bg: '#F7FAFB',
+              emergency: '#C93434',
+              'emergency-bg': '#FFF1F1',
+              'emergency-border': '#FED7D7',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '18px',
+            '3xl': '24px',
+          }
+        }
+      }
+    };
+  </script>
+<!-- Google Font: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style data-purpose="custom-styling">
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: #ECEFF1;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .device-shell {
+      width: 100%;
+      max-width: 390px;
+      min-height: 844px;
+    }
+  </style>
+</head>
+<body class="flex justify-center items-center min-h-screen py-0 sm:py-6">
+<!-- BEGIN: MobileContainer -->
+<main class="device-shell bg-brand-bg flex flex-col justify-between overflow-hidden shadow-2xl relative sm:rounded-[44px] min-h-[844px] px-6 pt-3 pb-8">
+<div>
+<!-- BEGIN: StatusBar -->
+<header class="flex justify-between items-center pt-2 pb-5 w-full select-none" data-purpose="ios-status-bar">
+<!-- iOS Time Indicator -->
+<span class="text-brand-navy font-bold text-[15px] tracking-tight">9:41</span>
+<!-- Status Bar Hardware Glyphs -->
+<div class="flex items-center space-x-1.5 text-brand-navy">
+<!-- Cellular Icon -->
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 18.25A9.97 9.97 0 012 12C2 6.48 6.48 2 12 2s10 4.48 10 10c0 2.32-.79 4.45-2.12 6.16l-.62-.64C20.35 16.03 21 14.1 21 12c0-4.97-4.03-9-9-9zm0 4c-2.76 0-5 2.24-5 5 0 1.28.48 2.45 1.28 3.34l.71-.71C8.38 14.03 8 13.07 8 12c0-2.21 1.79-4 4-4s4 1.79 4 4c0 1.07-.38 2.03-.99 2.63l.71.71C16.52 14.45 17 13.28 17 12c0-2.76-2.24-5-5-5zm0 4c-.55 0-1 .45-1 1 0 .28.11.53.29.71.18.18.43.29.71.29s.53-.11.71-.29c.18-.18.29-.43.29-.71 0-.55-.45-1-1-1z"></path>
+</svg>
+<!-- Wifi Icon -->
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98A16.88 16.88 0 0012 4zm0 3.7c3.42 0 6.55 1.28 8.95 3.39L12 19.98 3.05 11.09C5.45 8.98 8.58 7.7 12 7.7z"></path>
+</svg>
+<!-- Battery Icon -->
+<svg class="w-6 h-3 fill-current ml-0.5" viewbox="0 0 24 12">
+<rect fill="none" height="10" rx="3" stroke="currentColor" stroke-width="1.5" width="19" x="1" y="1"></rect>
+<rect fill="currentColor" height="7" rx="1.5" width="14" x="2.5" y="2.5"></rect>
+<path d="M21.5 4.5v3" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+</div>
+</header>
+<!-- END: StatusBar -->
+<!-- BEGIN: BrandHeader -->
+<section class="flex items-center justify-between mt-1 mb-6" data-purpose="app-brand-identity">
+<div class="flex items-center space-x-3">
+<!-- Squircle Logo Icon matching PUB-02 -->
+<div class="w-12 h-12 rounded-2xl bg-brand-teal flex items-center justify-center text-white shadow-sm flex-shrink-0">
+<svg class="w-7 h-7 fill-current" viewbox="0 0 24 24">
+<path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.22.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.85 7h10.29l1.04 3H5.81l1.04-3zM19 17H5v-4.66l.12-.34h13.77l.11.34V17z"></path>
+<!-- Cross Glyphs -->
+<path d="M11 10.5h2v2h2v2h-2v2h-2v-2H9v-2h2z"></path>
+</svg>
+</div>
+<div>
+<h1 class="text-brand-navy font-extrabold text-base tracking-wide leading-tight uppercase">Ambulance</h1>
+<p class="text-brand-teal font-bold text-xs tracking-wider uppercase">Network</p>
+</div>
+</div>
+<!-- Region Tag -->
+<div class="px-2.5 py-1 bg-white border border-brand-border rounded-full text-[11px] font-bold text-brand-slate uppercase tracking-wider shadow-2xs">
+          India
+        </div>
+</section>
+<!-- END: BrandHeader -->
+<!-- BEGIN: HeroPillAndTitle -->
+<section class="mb-6" data-purpose="onboarding-welcome">
+<!-- Pill Badge matching PUB-02 exact style -->
+<div class="inline-flex items-center space-x-2 bg-brand-teal-light text-brand-teal px-3.5 py-1.5 rounded-full mb-3.5">
+<span class="w-2 h-2 rounded-full bg-brand-teal inline-block"></span>
+<span class="text-[11px] font-extrabold uppercase tracking-wide">Help, when it matters</span>
+</div>
+<h2 class="text-[30px] font-extrabold text-brand-navy leading-[1.15] tracking-tight mb-2">
+          Choose your<br/>language.
+        </h2>
+<p class="text-[14px] text-brand-slate leading-relaxed font-medium">
+          Select your preferred language to continue. You can change this anytime in settings.
+        </p>
+</section>
+<!-- END: HeroPillAndTitle -->
+<!-- BEGIN: LanguageSelection -->
+<section aria-label="Select Language" class="space-y-3 mb-6" data-purpose="language-picker">
+<!-- Language Option 1: English (Selected State) -->
+<button aria-pressed="true" class="lang-card w-full flex items-center justify-between p-4 rounded-2xl bg-white border-2 border-brand-teal shadow-xs transition-all text-left group" data-purpose="language-option-english" onclick="selectLanguage(this, 'en')" type="button">
+<div class="flex items-center space-x-3.5">
+<div class="w-10 h-10 rounded-xl bg-brand-teal-light flex items-center justify-center text-brand-teal font-extrabold text-base">
+              EN
+            </div>
+<div>
+<p class="text-brand-navy font-bold text-[16px] leading-tight">English</p>
+<p class="text-brand-slate text-[12px] font-medium mt-0.5">Default language</p>
+</div>
+</div>
+<!-- Selected Radio Dot -->
+<div class="check-indicator w-6 h-6 rounded-full bg-brand-teal flex items-center justify-center text-white">
+<svg class="w-3.5 h-3.5 fill-current stroke-current stroke-1" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path>
+</svg>
+</div>
+</button>
+<!-- Language Option 2: Tamil -->
+<button aria-pressed="false" class="lang-card w-full flex items-center justify-between p-4 rounded-2xl bg-white border border-brand-border hover:border-slate-300 shadow-xs transition-all text-left group" data-purpose="language-option-tamil" onclick="selectLanguage(this, 'ta')" type="button">
+<div class="flex items-center space-x-3.5">
+<div class="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-brand-navy font-bold text-base">
+              த
+            </div>
+<div>
+<p class="text-brand-navy font-bold text-[16px] leading-tight">தமிழ்</p>
+<p class="text-brand-slate text-[12px] font-medium mt-0.5">Tamil</p>
+</div>
+</div>
+<!-- Unselected Radio Circle -->
+<div class="check-indicator w-6 h-6 rounded-full border-2 border-slate-300"></div>
+</button>
+</section>
+<!-- END: LanguageSelection -->
+<!-- BEGIN: PrimaryAction -->
+<div class="mb-5">
+<a class="w-full flex items-center justify-center bg-brand-navy hover:bg-[#0c1f30] active:scale-[0.99] text-white font-bold text-[15px] py-4 rounded-2xl shadow-md transition-all space-x-2" data-purpose="primary-continue-cta" href="#signed-out-home" id="continue-button">
+<span>Continue</span>
+<svg class="w-4 h-4 fill-current ml-1" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+<!-- END: PrimaryAction -->
+</div>
+<div>
+<!-- BEGIN: EmergencyShortcutCard -->
+<!-- Critical Instant Emergency Help Shortcut matching PUB-02 Government Help card styling -->
+<section class="rounded-2xl bg-brand-emergency-bg border border-brand-emergency-border p-4 mb-3 relative overflow-hidden transition-transform active:scale-[0.99]" data-purpose="government-emergency-shortcut">
+<a class="block w-full" href="#government-help">
+<!-- Top Row: Badge and Arrow -->
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center space-x-2.5">
+<!-- Red Shield Icon Container identical to PUB-02 / PUB-03 -->
+<div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-brand-emergency shadow-2xs flex-shrink-0">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4a1 1 0 011 1v2h2a1 1 0 110 2h-2v2a1 1 0 11-2 0v-2H9a1 1 0 110-2h2V6a1 1 0 011-1z"></path>
+</svg>
+</div>
+<div>
+<p class="text-[10px] font-extrabold uppercase tracking-wider text-brand-emergency leading-none mb-1">
+                  Public Emergency Service
+                </p>
+<h3 class="text-brand-navy font-bold text-[15px] leading-tight">
+                  Government Help
+                </h3>
+</div>
+</div>
+<!-- Red Navigation Arrow -->
+<div class="w-8 h-8 rounded-full flex items-center justify-center text-brand-emergency">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 20 20">
+<path clip-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" fill-rule="evenodd"></path>
+</svg>
+</div>
+</div>
+<!-- Bottom Micro-info and Tag -->
+<div class="flex items-center justify-between pt-1">
+<span class="text-brand-slate text-[12px] font-medium">
+              Call 112 or available 108
+            </span>
+<span class="bg-white/90 text-brand-emergency font-extrabold text-[9px] uppercase px-2 py-0.5 rounded-full border border-red-100">
+              No login needed
+            </span>
+</div>
+</a>
+</section>
+<!-- END: EmergencyShortcutCard -->
+<!-- BEGIN: ComplianceFooter -->
+<footer class="flex items-start space-x-2 px-1 pt-1" data-purpose="compliance-disclaimer">
+<!-- Trust/Shield Icon -->
+<svg class="w-4 h-4 text-brand-slate flex-shrink-0 mt-0.5 fill-none stroke-current stroke-2" viewbox="0 0 24 24">
+<path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<p class="text-[11px] text-brand-slate leading-tight">
+          This app doesn't dispatch government ambulances. Official emergency calling is always free and direct.
+        </p>
+</footer>
+<!-- END: ComplianceFooter -->
+<!-- iOS Home Indicator -->
+<div aria-hidden="true" class="w-32 h-1 bg-slate-300 rounded-full mx-auto mt-4"></div>
+</div>
+</main>
+<!-- END: MobileContainer -->
+<!-- BEGIN: InteractiveHandlers -->
+<script data-purpose="event-handlers">
+    /**
+     * Toggles language selection UI state and updates CTA label
+     * @param {HTMLElement} element - Selected language card
+     * @param {string} langCode - 'en' | 'ta'
+     */
+    function selectLanguage(element, langCode) {
+      const cards = document.querySelectorAll('.lang-card');
+      cards.forEach(card => {
+        card.classList.remove('border-2', 'border-brand-teal');
+        card.classList.add('border', 'border-brand-border');
+        card.setAttribute('aria-pressed', 'false');
+        
+        // Reset check indicator
+        const indicator = card.querySelector('.check-indicator');
+        indicator.className = 'check-indicator w-6 h-6 rounded-full border-2 border-slate-300';
+        indicator.innerHTML = '';
+      });
+
+      // Activate clicked item
+      element.classList.remove('border', 'border-brand-border');
+      element.classList.add('border-2', 'border-brand-teal');
+      element.setAttribute('aria-pressed', 'true');
+
+      const activeIndicator = element.querySelector('.check-indicator');
+      activeIndicator.className = 'check-indicator w-6 h-6 rounded-full bg-brand-teal flex items-center justify-center text-white';
+      activeIndicator.innerHTML = `
+        <svg class="w-3.5 h-3.5 fill-current stroke-current stroke-1" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+        </svg>
+      `;
+
+      // Update CTA copy for Tamil if selected
+      const continueBtnText = document.querySelector('#continue-button span');
+      if (langCode === 'ta') {
+        continueBtnText.textContent = 'தொடரவும்';
+      } else {
+        continueBtnText.textContent = 'Continue';
+      }
+    }
+  </script>
+<!-- END: InteractiveHandlers -->
+</body></html>

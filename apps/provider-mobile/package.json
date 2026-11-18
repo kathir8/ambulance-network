@@ -1,0 +1,9 @@
+{
+  "name": "@ambulance/provider-mobile",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2"
+  }
+}

@@ -1,0 +1,30 @@
+/* Ambulance Network brand foundation. Supporting tokens are provisional. */
+:root {
+  --an-primary: #057e83;
+  --an-navy: #10263b;
+  --an-emergency: #c93434;
+  --an-surface: #ffffff;
+  --an-bg: #f7fafb;
+  --an-border: #dce6ea;
+  --an-text-muted: #4e6470;
+  --an-radius: 12px;
+  --an-focus-ring: 0 0 0 3px rgba(5, 126, 131, 0.25);
+  --an-font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+  font-family: var(--an-font);
+  color: var(--an-navy);
+  background: var(--an-bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--an-font); }
+button, input, select, textarea { font: inherit; }
+:focus-visible { outline: 3px solid var(--an-primary); outline-offset: 2px; }
+:root {
+  --ion-color-primary: #057e83;
+  --ion-color-primary-rgb: 5,126,131;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #046f73;
+  --ion-color-primary-tint: #1e8b8e;
+  --ion-font-family: var(--an-font);
+}

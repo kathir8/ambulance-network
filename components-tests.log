@@ -1,0 +1,168 @@
+[WebServer] (node:22072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 13 tests using 1 worker
+
+(node:11576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e-public\auth.spec.ts:16:1 › phone validation and unavailable API never pretend to send SMS (560ms)
+  ok  2 tests\e2e-public\auth.spec.ts:29:1 › OTP paste, invalid code, cooldown, resend, verified session and expiry (5.5s)
+  ok  3 tests\e2e-public\auth.spec.ts:57:1 › expiry and retry limits keep emergency help available (1.8s)
+  ok  4 tests\e2e-public\auth.spec.ts:69:38 › auth screen layouts and accessibility: en (4.9s)
+  ok  5 tests\e2e-public\auth.spec.ts:69:38 › auth screen layouts and accessibility: ta (4.7s)
+  x   6 tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help (5.6s)
+(node:12808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   7 tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry (5.4s)
+(node:24364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 tests\e2e-public\entry.spec.ts:25:1 › PUB-02 opens private login without making an OTP request automatically (376ms)
+  x   9 tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch (5.3s)
+(node:8896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  10 tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help (5.5s)
+(node:10516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en (10.2s)
+  ok 12 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in ta (9.0s)
+  ok 13 tests\e2e-public\entry.spec.ts:82:1 › keyboard can select a language and activate Continue (365ms)
+
+
+  1) tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('link', { name: '112 அழைக்கவும்' })
+    Expected: "tel:112"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('link', { name: '112 அழைக்கவும்' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: '112 அழைக்கவும்' })
+
+
+      11 |   await expect(page.locator('html')).toHaveAttribute('lang', 'ta');
+      12 |   await page.locator('an-emergency-help').click();
+    > 13 |   await expect(page.getByRole('link', { name: '112 அழைக்கவும்' })).toHaveAttribute('href', 'tel:112');
+         |                                                                    ^
+      14 |   await expect(page.getByRole('link', { name: '108 அழைக்கவும்' })).toHaveAttribute('href', 'tel:108');
+      15 | });
+      16 |
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:13:68
+
+    Error Context: test-results\entry-PUB-01-selects-and-p-9b461-ugh-home-and-emergency-help\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-PUB-01-selects-and-p-9b461-ugh-home-and-emergency-help\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-PUB-01-selects-and-p-9b461-ugh-home-and-emergency-help\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: 'Call 112', exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: 'Call 112', exact: true }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Call 112', exact: true })
+
+
+      18 |   await page.goto('/');
+      19 |   await page.locator('an-emergency-help').click();
+    > 20 |   await expect(page.getByRole('link', { name: 'Call 112', exact: true })).toBeVisible();
+         |                                                                           ^
+      21 |   await page.getByRole('link', { name: 'Go back' }).click();
+      22 |   await expect(page.getByRole('heading', { name: 'Choose your language.' })).toBeVisible();
+      23 | });
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:20:75
+
+    Error Context: test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('link', { name: 'Call 112', exact: true })
+    Expected: "tel:112"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('link', { name: 'Call 112', exact: true }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Call 112', exact: true })
+
+
+      40 |   await context.setOffline(true);
+      41 |   await page.locator('an-emergency-help').click();
+    > 42 |   await expect(page.getByRole('link', { name: 'Call 112', exact: true })).toHaveAttribute('href', 'tel:112');
+         |                                                                           ^
+      43 |   await expect(page.getByRole('link', { name: 'Call 108', exact: true })).toHaveAttribute('href', 'tel:108');
+      44 |   await expect(page.locator('.dialler-note')).toContainText('cannot confirm the call connected');
+      45 |   await expect(page.locator('.network-note')).toContainText('dial 112 manually');
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:42:75
+
+    Error Context: test-results\entry-PUB-03-remains-reach-d5275-d-and-never-claims-dispatch\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-PUB-03-remains-reach-d5275-d-and-never-claims-dispatch\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-PUB-03-remains-reach-d5275-d-and-never-claims-dispatch\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: '112 அழைக்கவும்' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: '112 அழைக்கவும்' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: '112 அழைக்கவும்' })
+
+
+      56 |   await page.getByRole('button', { name: 'தமிழ் Tamil' }).click();
+      57 |   await page.locator('an-emergency-help').click();
+    > 58 |   await expect(page.getByRole('link', { name: '112 அழைக்கவும்' })).toBeVisible();
+         |                                                                    ^
+      59 | });
+      60 |
+      61 | for (const locale of ['en', 'ta']) {
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:58:68
+
+    Error Context: test-results\entry-storage-unavailable--2443e-election-or-government-help\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-storage-unavailable--2443e-election-or-government-help\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-storage-unavailable--2443e-election-or-government-help\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help 
+    tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry 
+    tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch 
+    tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help 
+  9 passed (1.1m)

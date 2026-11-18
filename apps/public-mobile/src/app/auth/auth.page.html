@@ -1,0 +1,47 @@
+<ion-content>
+  <div class="auth-shell" [class.session]="screen === 'session'" [class.otp]="screen === 'otp'" [attr.lang]="locale.language()">
+    <header>
+      @if (screen === 'otp') { <button type="button" anButton variant="icon" class="back" (click)="edit()" [attr.aria-label]="t('entry.goBack')"><an-icon name="back" /></button> }
+      @else { <a anButton variant="icon" class="back" routerLink="/home" [attr.aria-label]="t('entry.goBack')"><an-icon name="back" /></a> }
+      <strong>{{ screen === 'otp' ? t('auth.otpVerification') : t('auth.privateAmbulanceLogin') }}</strong>
+      @if (screen === 'otp') { <span class="avatar"><an-icon name="person" /></span> }
+    </header>
+    <main>
+      <span class="badge" [class.blue]="screen === 'login'"><i></i>{{ screen === 'login' ? t('auth.verifiedProviderNetwork') : screen === 'otp' ? t('auth.mobileVerification') : t('auth.sessionRequired') }}</span>
+      @if (screen === 'login') {
+        <section class="intro"><h1>{{ t('auth.signInToPrivateAmbulance') }}</h1><p>{{ t('auth.enterYourMobileNumberToContinueWeLl') }}</p></section>
+        <form (submit)="send($event)" novalidate>
+          <an-mobile-number [label]="t('auth.mobileNumber')" [placeholder]="t('auth.enter10DigitMobileNumber')"
+            [errorText]="t('auth.enterAValid10DigitMobileNumberStarting')" [countryCode]="t('auth.countryCode')"
+            [ngModel]="phone()" (ngModelChange)="phone.set($event); error.set('')" [ngModelOptions]="{standalone: true}"
+            [disabled]="busy()" [showError]="touched()" describedBy="privacy-notice" />
+          <div class="note" id="privacy-notice"><an-icon name="verified" /><p>{{ t('auth.yourVerifiedMobileNumberWillBeUsedAs') }} <a routerLink="/privacy">{{ t('auth.privacyNotice') }}</a></p></div>
+          <button anButton variant="primary" class="primary" type="submit" [disabled]="!validPhone() || busy() || locked() || retryAt() > now()">{{ busy() ? t('auth.requestingCode') : t('auth.sendOtp') }}<an-icon /></button>
+          <p class="caption centered">{{ t('auth.standardOperatorSmsRatesMayApply') }}</p>
+        </form>
+      } @else if (screen === 'otp') {
+        <section class="intro"><h1>{{ t('auth.verifyOtp') }}</h1><p class="caption">{{ t('auth.enterTheVerificationCodeSentToYourMobile') }}</p></section>
+        <div class="number-context"><div><span class="caption">{{ t('auth.mobileNumber2') }}</span><strong>{{ maskedPhone() }}</strong></div><button type="button" anButton variant="text" class="text-button" (click)="edit()">{{ t('auth.editNumber') }}<an-icon name="edit" /></button></div>
+        <form (submit)="verify($event)">
+          <fieldset><legend>{{ t('auth.verificationCode') }}</legend><div class="digits">
+            @for (i of indices; track i) { <input #otpBox type="text" inputmode="numeric" [attr.autocomplete]="i === 0 ? 'one-time-code' : 'off'" maxlength="6" [attr.aria-label]="t('auth.digit', { number: i + 1 })" [value]="digits()[i]" (input)="enterDigit(i, $event)" (paste)="paste(i, $event)" (keydown)="key(i, $event)" (focus)="otpBox.select()" [disabled]="busy()" /> }
+          </div></fieldset>
+          <p class="caption centered">{{ t('auth.enterThe6DigitCode') }}</p>
+          <button anButton variant="primary" class="primary" type="submit" [disabled]="!canVerify()">{{ busy() ? t('auth.pleaseWait') : t('auth.verifyOtp') }}<an-icon /></button>
+        </form>
+        <div class="resend"><div class="caption">{{ t('auth.didnTReceiveTheCode') }} <button type="button" anButton variant="text" class="text-button" (click)="resend()" [disabled]="!auth.challenge() || cooldown() > 0 || busy() || locked()">{{ t('auth.resendOtp') }}</button></div><p class="caption">@if (cooldown() > 0) { {{ t('auth.resendCountdown', { seconds: cooldown() }) }} } @else if (!auth.challenge()) { {{ t('auth.enterYourMobileNumberToRequestACode') }} } </p></div>
+        @if (expired()) { <p class="error" role="status">{{ t('auth.thisCodeHasExpiredRequestANewCode') }}</p> }
+        <div class="note"><an-icon name="verified" /><p>{{ t('auth.yourVerifiedMobileNumberIsRequiredToContinue') }}</p></div>
+      } @else {
+        <section class="intro"><h1>{{ t('auth.sessionExpired') }}</h1><p>{{ t('auth.pleaseVerifyYourMobileNumberAgainToContinue') }}</p></section>
+        <div class="protected note"><span class="lock"><an-icon name="lock" /></span><div><h2>{{ t('auth.protectedPatientFlow') }}</h2><p>{{ t('auth.safeguardingCriticalDispatchCredentials') }}</p></div></div>
+        <div class="session-note note"><an-icon name="verified" /><div><h2>{{ t('auth.forYourSecurityPrivateAmbulanceAccessRequiresAn') }}</h2><p>{{ t('auth.ifYouContinueWeLlAskYouTo') }}</p></div></div>
+        <div><a anButton variant="primary" class="primary" routerLink="/private/login">{{ t('auth.continueToVerification') }}<an-icon /></a><a anButton variant="secondary" class="secondary" routerLink="/home">{{ t('auth.backToHome') }}</a></div>
+      }
+      @if (error(); as errorKey) { <p class="error" role="alert">{{ t(errorKey) }}</p> }
+      @if (notice(); as noticeKey) { <p class="caption" role="status">{{ t(noticeKey) }}</p> }
+      <an-emergency-help />
+      <footer><an-icon name="info" /><p class="caption">{{ t('auth.thisAppDoesNotDispatchGovernmentAmbulances') }}</p></footer>
+    </main>
+  </div>
+</ion-content>

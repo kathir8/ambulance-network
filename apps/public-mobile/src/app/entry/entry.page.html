@@ -1,0 +1,52 @@
+<ion-content>
+  <main class="screen" [class.entry]="screen === 'entry'" [class.help]="screen === 'help'" [attr.lang]="locale.language()">
+    @if (screen === 'entry' || screen === 'home') {
+      <header class="brand-header">
+        <div class="brand"><span class="logo"><an-icon name="ambulance" /></span><div><strong>{{ t('brand.ambulance') }}</strong><span>{{ t('brand.network') }}</span></div></div>
+        @if (screen === 'entry') { <span class="region">{{ t('entry.india') }}</span> }
+        @else { <a class="language-link" routerLink="/" [attr.aria-label]="t('entry.changeLanguage')">{{ t('language.current') }}<an-icon name="chevron" /></a> }
+      </header>
+      <section class="intro">
+        <span class="eyebrow"><span class="dot"></span>{{ t('entry.helpWhenItMatters') }}</span>
+        @if (screen === 'entry') {
+          <h1>{{ t('entry.chooseYour') }}<br>{{ t('entry.language') }}</h1>
+          <p>{{ t('entry.selectYourPreferredLanguageToContinueYouCan') }}</p>
+        } @else {
+          <h1>{{ t('entry.helpIsCloser') }}<br>{{ t('entry.thanYouThink') }}</h1>
+          <p>{{ t('entry.chooseHowYouWantToGetHelp') }}<br>{{ t('entry.emergencyCallingIsAlwaysAvailable') }}</p>
+        }
+      </section>
+      @if (screen === 'entry') {
+        <section class="languages" [attr.aria-label]="t('entry.selectLanguage')">
+          <button anButton variant="custom" type="button" class="language-card" [class.selected]="locale.language() === 'en'" [attr.aria-pressed]="locale.language() === 'en'" (click)="locale.select('en')">
+            <span class="language-symbol">{{ t('language.englishSymbol') }}</span><span class="language-copy"><strong lang="en">{{ t('language.englishName') }}</strong><small>{{ t('entry.defaultLanguage') }}</small></span><span class="radio">@if (locale.language() === 'en') { <an-icon name="check" /> }</span>
+          </button>
+          <button anButton variant="custom" type="button" class="language-card" [class.selected]="locale.language() === 'ta'" [attr.aria-pressed]="locale.language() === 'ta'" (click)="locale.select('ta')">
+            <span class="language-symbol" lang="ta">{{ t('language.tamilSymbol') }}</span><span class="language-copy"><strong lang="ta">{{ t('language.tamilName') }}</strong><small lang="en">{{ t('language.tamilEnglishName') }}</small></span><span class="radio">@if (locale.language() === 'ta') { <an-icon name="check" /> }</span>
+          </button>
+        </section>
+        <a anButton variant="custom" class="continue" routerLink="/home">{{ t('entry.continue') }}<an-icon /></a>
+        <div class="entry-spacer"></div>
+      } @else {
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 342 142" fill="none"><path d="M0 118C80 115 260 115 342 118V142H0Z" fill="#C2E2EB"/><path d="M15 106c40-6 70-10 95-10m150-4c30 6 60 10 75 12" stroke="#9CCCD8" stroke-width="2.5" stroke-dasharray="4 5"/><circle cx="279" cy="35" r="22" fill="#ffffffb3"/><path d="M279 24v22m-11-11h22" stroke="#459BAA" stroke-width="3" stroke-linecap="round"/>
+            <g transform="translate(62 40)"><path d="M14 26c0-7 5-12 12-12h108c7 0 12 5 12 12v49H14Z" fill="white" stroke="#135D68" stroke-width="3"/><path d="M146 32h22c4 0 8 3 10 7l14 23c1 2 1 4 1 6v7h-47Z" fill="white" stroke="#135D68" stroke-width="3"/><path d="M152 38h13c3 0 5 2 7 4l10 16h-30Z" fill="#C5E6EE"/><path d="M78 27v24m-12-12h24" stroke="#D33F34" stroke-width="8"/><circle cx="56" cy="76" r="13" fill="#132E3F"/><circle cx="164" cy="76" r="13" fill="#132E3F"/><circle cx="56" cy="76" r="5" fill="white"/><circle cx="164" cy="76" r="5" fill="white"/></g>
+          </svg>
+        </div>
+      }
+      <an-emergency-help [fromEntry]="screen === 'entry'" />
+      @if (screen === 'home') {
+        <a anButton variant="custom" class="private-card" routerLink="/private/login"><span class="card-icon"><an-icon name="ambulance" /></span><div class="card-copy"><h2>{{ t('entry.privateAmbulance') }}</h2><p>{{ t('entry.findVerifiedPrivateProviders') }}</p><small>{{ t('entry.mobileOtpRequired') }}</small></div><an-icon /></a>
+      }
+      <footer class="disclaimer"><an-icon name="info" /><p>{{ t('entry.thisAppDoesnTDispatchGovernmentAmbulances') }}@if (screen === 'entry') { {{ t('entry.officialEmergencyCallingIsFreeAndDirect') }} }</p></footer>
+    } @else if (screen === 'help') {
+      <header class="navigation"><a anButton variant="custom" class="back" [routerLink]="back" [attr.aria-label]="t('entry.goBack')"><an-icon name="back" /></a><strong>{{ t('entry.emergencyServices') }}</strong><span class="country">{{ t('entry.india') }}</span></header>
+      <section class="help-intro"><span class="help-icon"><an-icon name="shield" /></span><h1>{{ t('entry.government') }}<br>{{ t('entry.emergencyHelp') }}</h1><p>{{ t('entry.forUrgentMedicalAssistanceCallAnOfficialEmergency') }}</p></section>
+      <section class="call-info"><an-icon name="phone" /><div><h2>{{ t('entry.callFromYourPhone') }}</h2><p>{{ t('entry.noAccountOtpOrAppBookingNeeded') }}</p></div></section>
+      <section class="number-card national" aria-labelledby="national-number"><div><h2>{{ t('entry.nationalEmergencyNumber') }}</h2><strong id="national-number">{{ t('emergency.nationalNumber') }}</strong><p>{{ t('entry.availableAcrossIndia') }}</p></div><a anButton variant="custom" href="tel:112" [attr.aria-label]="t('entry.call112')"><an-icon name="phone" />{{ t('entry.call') }}</a></section>
+      <section class="number-card regional" aria-labelledby="regional-number"><div><h2>{{ t('entry.ambulanceTamilNadu') }}</h2><strong id="regional-number">{{ t('emergency.regionalNumber') }}</strong><p>{{ t('entry.whereThisServiceIsAvailable') }}</p></div><a anButton variant="custom" href="tel:108" [attr.aria-label]="t('entry.call108')"><an-icon name="phone" />{{ t('entry.call') }}</a></section>
+      <section class="dialler-note"><an-icon name="info" /><div><h2>{{ t('entry.opensYourPhoneSDialler') }}</h2><p>{{ t('entry.thisAppCannotConfirmTheCallConnectedOr') }}</p></div></section>
+      <footer class="network-note"><p>{{ t('entry.ifYourPhoneNetworkIsUnavailableCallsMay') }}</p><p>{{ t('entry.ifTheDiallerDoesNotOpenDial112') }}</p></footer>
+    }
+  </main>
+</ion-content>

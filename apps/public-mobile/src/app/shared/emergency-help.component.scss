@@ -1,0 +1,10 @@
+:host { display:block; }
+.emergency { background:#faeded; padding:16px; border-radius:16px; color:#181c1d; }
+.emergency-intro { display:flex; gap:12px; align-items:flex-start; margin-bottom:16px; }
+.emergency-icon { background:#ffdad7; color:#ad1e23; border-radius:50%; padding:10px; display:flex; }
+h2 { margin:0; font-size:14px; font-weight:600; line-height:1.45; }
+p { margin:2px 0 0; color:#4c6078; font-size:12px; line-height:1.5; }
+.emergency-link { display:flex; align-items:center; gap:8px; background:#ad1e23; color:#fff; border-radius:10px; padding:12px; min-height:48px; font-size:13px; font-weight:600; text-decoration:none; }
+.emergency-link an-icon { width:20px; height:20px; }.emergency-link span { flex:1; }
+.emergency-link small { white-space:nowrap; font-size:11px; padding:3px 4px; background:#ffffff25; border-radius:4px; }
+@media(max-width:350px) { .emergency-link { flex-wrap:wrap; }.emergency-link small { margin-left:auto; } }

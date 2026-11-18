@@ -1,0 +1,14 @@
+[WebServer] (node:4120) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:20680) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e-public\journey.spec.ts:19:1 › PUB-05 requires a verified session, including direct destination access (1.3s)
+  ok 2 tests\e2e-public\journey.spec.ts:27:1 › PUB-05 preserves four distinct journey choices without submitting a booking (1.6s)
+  ok 3 tests\e2e-public\journey.spec.ts:50:1 › PUB-05 emergency component stays reachable offline and account is a blank destination (863ms)
+  ok 4 tests\e2e-public\journey.spec.ts:60:38 › PUB-05 layout, shared controls and accessibility: en (3.7s)
+  ok 5 tests\e2e-public\journey.spec.ts:60:38 › PUB-05 layout, shared controls and accessibility: ta (4.8s)
+
+  5 passed (14.6s)

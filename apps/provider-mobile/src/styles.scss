@@ -1,0 +1,3 @@
+@use '../../../libs/design-tokens/tokens';
+/* Minimal reset for Ionic hosting; no provider SDK/map loaded at startup. */
+html, body { min-height: 100%; }

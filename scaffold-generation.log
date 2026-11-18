@@ -1,0 +1,494 @@
+Node v24.22.3; .NET SDK 10.0.302
+
+> npx --yes @angular/cli@22 new ambulance-network --directory . --no-create-application --skip-git --skip-install --package-manager npm --strict --defaults --file-name-style-guide=2016
+CREATE .prettierrc (173 bytes)
+CREATE angular.json (193 bytes)
+CREATE package.json (742 bytes)
+CREATE README.md (1528 bytes)
+CREATE tsconfig.json (810 bytes)
+CREATE .editorconfig (331 bytes)
+CREATE .gitignore (666 bytes)
+CREATE .vscode/extensions.json (134 bytes)
+CREATE .vscode/launch.json (490 bytes)
+CREATE .vscode/tasks.json (1020 bytes)
+
+> npm install
+
+added 150 packages, and audited 151 packages in 1m
+
+52 packages are looking for funding
+  run `npm fund` for details
+
+6 high severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> npx ng generate application public-mobile --project-root apps/public-mobile --routing --style=scss --ssr=false --file-name-style-guide=2016 --skip-install --defaults
+CREATE apps/public-mobile/src/app/app.component.spec.ts (721 bytes)
+CREATE apps/public-mobile/src/app/app.component.ts (329 bytes)
+CREATE apps/public-mobile/src/app/app.component.scss (0 bytes)
+CREATE apps/public-mobile/src/app/app.component.html (20488 bytes)
+CREATE apps/public-mobile/src/main.ts (238 bytes)
+CREATE apps/public-mobile/src/app/app.config.ts (322 bytes)
+CREATE apps/public-mobile/src/app/app.routes.ts (80 bytes)
+CREATE apps/public-mobile/tsconfig.app.json (416 bytes)
+CREATE apps/public-mobile/tsconfig.spec.json (427 bytes)
+CREATE apps/public-mobile/public/favicon.ico (15086 bytes)
+CREATE apps/public-mobile/src/index.html (311 bytes)
+CREATE apps/public-mobile/src/styles.scss (81 bytes)
+UPDATE angular.json (2996 bytes)
+UPDATE tsconfig.json (977 bytes)
+UPDATE package.json (793 bytes)
+
+> npx ng generate application provider-mobile --project-root apps/provider-mobile --routing --style=scss --ssr=false --file-name-style-guide=2016 --skip-install --defaults
+CREATE apps/provider-mobile/src/app/app.component.spec.ts (723 bytes)
+CREATE apps/provider-mobile/src/app/app.component.ts (331 bytes)
+CREATE apps/provider-mobile/src/app/app.component.scss (0 bytes)
+CREATE apps/provider-mobile/src/app/app.component.html (20488 bytes)
+CREATE apps/provider-mobile/src/main.ts (238 bytes)
+CREATE apps/provider-mobile/src/app/app.config.ts (322 bytes)
+CREATE apps/provider-mobile/src/app/app.routes.ts (80 bytes)
+CREATE apps/provider-mobile/tsconfig.app.json (416 bytes)
+CREATE apps/provider-mobile/tsconfig.spec.json (427 bytes)
+CREATE apps/provider-mobile/public/favicon.ico (15086 bytes)
+CREATE apps/provider-mobile/src/index.html (313 bytes)
+CREATE apps/provider-mobile/src/styles.scss (81 bytes)
+UPDATE angular.json (5594 bytes)
+UPDATE tsconfig.json (1087 bytes)
+
+> npx ng generate application admin-web --project-root apps/admin-web --routing --style=scss --ssr=false --file-name-style-guide=2016 --skip-install --defaults
+CREATE apps/admin-web/src/app/app.component.spec.ts (717 bytes)
+CREATE apps/admin-web/src/app/app.component.ts (325 bytes)
+CREATE apps/admin-web/src/app/app.component.scss (0 bytes)
+CREATE apps/admin-web/src/app/app.component.html (20488 bytes)
+CREATE apps/admin-web/src/main.ts (238 bytes)
+CREATE apps/admin-web/src/app/app.config.ts (322 bytes)
+CREATE apps/admin-web/src/app/app.routes.ts (80 bytes)
+CREATE apps/admin-web/tsconfig.app.json (416 bytes)
+CREATE apps/admin-web/tsconfig.spec.json (427 bytes)
+CREATE apps/admin-web/public/favicon.ico (15086 bytes)
+CREATE apps/admin-web/src/index.html (307 bytes)
+CREATE apps/admin-web/src/styles.scss (81 bytes)
+UPDATE angular.json (8241 bytes)
+UPDATE tsconfig.json (1216 bytes)
+
+> npx ng generate library ui-core --project-root libs/ui-core --prefix=an --skip-install --defaults
+CREATE libs/ui-core/ng-package.json (162 bytes)
+CREATE libs/ui-core/package.json (223 bytes)
+CREATE libs/ui-core/README.md (1498 bytes)
+CREATE libs/ui-core/tsconfig.lib.json (503 bytes)
+CREATE libs/ui-core/tsconfig.lib.prod.json (412 bytes)
+CREATE libs/ui-core/tsconfig.spec.json (464 bytes)
+CREATE libs/ui-core/src/public-api.ts (77 bytes)
+CREATE libs/ui-core/src/lib/ui-core.spec.ts (555 bytes)
+CREATE libs/ui-core/src/lib/ui-core.ts (210 bytes)
+UPDATE angular.json (8939 bytes)
+UPDATE package.json (822 bytes)
+UPDATE tsconfig.json (1415 bytes)
+
+> npx ng generate library ui-mobile --project-root libs/ui-mobile --prefix=an --skip-install --defaults
+CREATE libs/ui-mobile/ng-package.json (164 bytes)
+CREATE libs/ui-mobile/package.json (225 bytes)
+CREATE libs/ui-mobile/README.md (1504 bytes)
+CREATE libs/ui-mobile/tsconfig.lib.json (503 bytes)
+CREATE libs/ui-mobile/tsconfig.lib.prod.json (412 bytes)
+CREATE libs/ui-mobile/tsconfig.spec.json (464 bytes)
+CREATE libs/ui-mobile/src/public-api.ts (81 bytes)
+CREATE libs/ui-mobile/src/lib/ui-mobile.spec.ts (569 bytes)
+CREATE libs/ui-mobile/src/lib/ui-mobile.ts (216 bytes)
+UPDATE angular.json (9677 bytes)
+UPDATE tsconfig.json (1601 bytes)
+
+> npx ng generate library ui-web --project-root libs/ui-web --prefix=an --skip-install --defaults
+CREATE libs/ui-web/ng-package.json (161 bytes)
+CREATE libs/ui-web/package.json (222 bytes)
+CREATE libs/ui-web/README.md (1495 bytes)
+CREATE libs/ui-web/tsconfig.lib.json (503 bytes)
+CREATE libs/ui-web/tsconfig.lib.prod.json (412 bytes)
+CREATE libs/ui-web/tsconfig.spec.json (464 bytes)
+CREATE libs/ui-web/src/public-api.ts (75 bytes)
+CREATE libs/ui-web/src/lib/ui-web.spec.ts (548 bytes)
+CREATE libs/ui-web/src/lib/ui-web.ts (207 bytes)
+UPDATE angular.json (10397 bytes)
+UPDATE tsconfig.json (1759 bytes)
+
+> npm install
+
+added 173 packages, and audited 326 packages in 55s
+
+97 packages are looking for funding
+  run `npm fund` for details
+
+13 high severity vulnerabilities
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @parcel/watcher@2.6.0 (install: node scripts/build-from-source.js)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   lmdb@3.5.6 (install: node-gyp-build-optional-packages)
+npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp-build-optional-packages)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> npm install @ionic/angular@^9
+
+added 5 packages, and audited 331 packages in 34s
+
+97 packages are looking for funding
+  run `npm fund` for details
+
+13 high severity vulnerabilities
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @parcel/watcher@2.6.0 (install: node-gyp rebuild)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   lmdb@3.5.6 (install: node-gyp rebuild)
+npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp rebuild)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> npm install --save-dev @capacitor/cli@^8
+
+added 91 packages, and audited 422 packages in 16s
+
+108 packages are looking for funding
+  run `npm fund` for details
+
+13 high severity vulnerabilities
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @parcel/watcher@2.6.0 (install: node-gyp rebuild)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   lmdb@3.5.6 (install: node-gyp rebuild)
+npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp rebuild)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> npm install --workspace @ambulance/public-mobile @capacitor/core@^8 @capacitor/android@^8
+
+added 2 packages, and audited 424 packages in 4s
+
+108 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @parcel/watcher@2.6.0 (install: node-gyp rebuild)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   lmdb@3.5.6 (install: node-gyp rebuild)
+npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp rebuild)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> npm install --workspace @ambulance/provider-mobile @capacitor/core@^8 @capacitor/android@^8
+
+up to date, audited 424 packages in 2s
+
+108 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @parcel/watcher@2.6.0 (install: node-gyp rebuild)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts   lmdb@3.5.6 (install: node-gyp rebuild)
+npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp rebuild)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> npm run verify:frontend
+
+> ambulance-network@0.0.0 verify:frontend
+> npm run build:ui && npm run build:public && npm run build:provider && npm run build:admin
+
+
+> ambulance-network@0.0.0 build:ui
+> ng build ui-core && ng build ui-mobile && ng build ui-web
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-core'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+√ Generating FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-core
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-core
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-core
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:50:27.174Z - Time: 3120ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-mobile'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+√ Generating FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-mobile
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-mobile
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-mobile
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:50:29.609Z - Time: 897ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-web'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+√ Generating FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-web
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-web
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-web
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:50:31.428Z - Time: 911ms
+
+
+> ambulance-network@0.0.0 build:public
+> ng build public-mobile --configuration production
+
+> Building...
+√ Building...
+Application bundle generation failed. [5.651 seconds] - 2026-11-18T03:50:38.329Z
+
+X [ERROR] Could not resolve "@ionic/angular/standalone"
+
+    apps/public-mobile/src/app/app.component.ts:2:40:
+      2 │ import { IonApp, IonRouterOutlet } from '@ionic/angular/standalone';
+        ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The path "./standalone" is not exported by package "@ionic/angular":
+
+    node_modules/@ionic/angular/package.json:48:13:
+      48 │   "exports": {
+         ╵              ^
+
+  You can mark the path "@ionic/angular/standalone" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+X [ERROR] Could not resolve "@ionic/angular/standalone"
+
+    apps/public-mobile/src/app/app.config.ts:3:36:
+      3 │ import { provideIonicAngular } from '@ionic/angular/standalone';
+        ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The path "./standalone" is not exported by package "@ionic/angular":
+
+    node_modules/@ionic/angular/package.json:48:13:
+      48 │   "exports": {
+         ╵              ^
+
+  You can mark the path "@ionic/angular/standalone" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+X [ERROR] Could not resolve "@ionic/angular/standalone"
+
+    apps/public-mobile/src/app/entry/entry.page.ts:3:27:
+      3 │ import { IonContent } from '@ionic/angular/standalone';
+        ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The path "./standalone" is not exported by package "@ionic/angular":
+
+    node_modules/@ionic/angular/package.json:48:13:
+      48 │   "exports": {
+         ╵              ^
+
+  You can mark the path "@ionic/angular/standalone" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+X [ERROR] TS2307: Cannot find module '@ionic/angular/standalone' or its corresponding type declarations. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/entry/entry.page.ts:3:27:
+      3 │ import { IonContent } from '@ionic/angular/standalone';
+        ╵                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/entry/entry.page.ts:8:30:
+      8 │   standalone: true, imports: [IonContent, RouterLink, IconComponent],
+        ╵                               ~~~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/entry/entry.page.ts:8:30:
+      8 │   standalone: true, imports: [IonContent, RouterLink, IconComponent],
+        ╵                               ~~~~~~~~~~
+
+
+X [ERROR] TS2307: Cannot find module '@ionic/angular/standalone' or its corresponding type declarations. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.config.ts:3:36:
+      3 │ import { provideIonicAngular } from '@ionic/angular/standalone';
+        ╵                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2307: Cannot find module '@ionic/angular/standalone' or its corresponding type declarations. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.component.ts:2:40:
+      2 │ import { IonApp, IonRouterOutlet } from '@ionic/angular/standalone';
+        ╵                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.component.ts:4:52:
+      4 │ ...: 'app-root', standalone: true, imports: [IonApp, IonRouterOutlet],
+        ╵                                              ~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.component.ts:4:52:
+      4 │ ...: 'app-root', standalone: true, imports: [IonApp, IonRouterOutlet],
+        ╵                                              ~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.component.ts:4:60:
+      4 │ ...: 'app-root', standalone: true, imports: [IonApp, IonRouterOutlet],
+        ╵                                                      ~~~~~~~~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/app.component.ts:4:60:
+      4 │ ...: 'app-root', standalone: true, imports: [IonApp, IonRouterOutlet],
+        ╵                                                      ~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2305: Module '"./app/app.component"' has no exported member 'App'. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/main.ts:3:9:
+      3 │ import { App } from './app/app.component';
+        ╵          ~~~
+
+
+X [ERROR] TS2307: Cannot find module '@ionic/angular/standalone' or its corresponding type declarations. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:2:60:
+      2 │ ...IonHeader, IonTitle, IonToolbar } from '@ionic/angular/standalone';
+        ╵                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:30:
+      4 │   standalone: true, imports: [IonContent, IonHeader, IonTitle, IonT...
+        ╵                               ~~~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:30:
+      4 │   standalone: true, imports: [IonContent, IonHeader, IonTitle, IonT...
+        ╵                               ~~~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:42:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                      ~~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:42:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                      ~~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:53:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                                 ~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:53:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                                 ~~~~~~~~
+
+
+X [ERROR] NG1010: 'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically. [plugin angular-compiler]
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:63:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                                           ~~~~~~~~~~
+
+  Unknown reference.
+
+    D:/kathir/namaste/ambulance-network/apps/public-mobile/src/app/pages/scaffold-home.page.ts:4:63:
+      4 │ ...lone: true, imports: [IonContent, IonHeader, IonTitle, IonToolbar],
+        ╵                                                           ~~~~~~~~~~
+
+
+file:///D:/kathir/namaste/ambulance-network/ambulance-network-scaffold.mjs:32
+  if (proc.status !== 0) throw new Error(`${bin} exited with code ${proc.status} (scaffold incomplete; do not rerun over generated files).`);
+                               ^
+
+Error: npm exited with code 1 (scaffold incomplete; do not rerun over generated files).
+    at run (file:///D:/kathir/namaste/ambulance-network/ambulance-network-scaffold.mjs:32:32)
+    at file:///D:/kathir/namaste/ambulance-network/ambulance-network-scaffold.mjs:275:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

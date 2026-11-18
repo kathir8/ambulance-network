@@ -1,0 +1,182 @@
+[WebServer] (node:23616) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:19200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e-public\entry.spec.ts:4:1 › PUB-01 selects and persists language through home and emergency help (2.1s)
+  x  2 tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry (1.7s)
+(node:19956) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  3 tests\e2e-public\entry.spec.ts:25:1 › PUB-02 private path remains unavailable without pretending OTP succeeded (977ms)
+(node:9400) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 4 tests\e2e-public\entry.spec.ts:37:1 › PUB-03 remains reachable offline after app load and never claims dispatch (940ms)
+  ok 5 tests\e2e-public\entry.spec.ts:50:1 › storage unavailable does not block language selection or government help (910ms)
+  x  6 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en (3.0s)
+(node:5792) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in ta (13.9s)
+  ok 8 tests\e2e-public\entry.spec.ts:82:1 › keyboard can select a language and activate Continue (790ms)
+
+
+  1) tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected substring: "Choose your"
+    Error: strict mode violation: getByRole('heading', { level: 1 }) resolved to 2 elements:
+        1) <h1 _ngcontent-ng-c681905384="">…</h1> aka getByRole('heading', { name: 'Choose your language.' })
+        2) <h1 _ngcontent-ng-c681905384="">…</h1> aka getByRole('heading', { name: 'Government Emergency Help' })
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      20 |   await expect(page.getByRole('link', { name: 'Call 112', exact: true })).toBeVisible();
+      21 |   await page.getByRole('link', { name: 'Go back' }).click();
+    > 22 |   await expect(page.getByRole('heading', { level: 1 })).toContainText('Choose your');
+         |                                                         ^
+      23 | });
+      24 |
+      25 | test('PUB-02 private path remains unavailable without pretending OTP succeeded', async ({ page }) => {
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:22:57
+
+    Error Context: test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-PUB-01-emergency-sho-83852-nguage-and-returns-to-entry\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) tests\e2e-public\entry.spec.ts:25:1 › PUB-02 private path remains unavailable without pretending OTP succeeded 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: getByRole('heading', { level: 1 })
+    Expected: "Sign-in is not available yet"
+    Error: strict mode violation: getByRole('heading', { level: 1 }) resolved to 2 elements:
+        1) <h1 _ngcontent-ng-c681905384="">…</h1> aka getByRole('heading', { name: 'Help is closer than you think.' })
+        2) <h1 _ngcontent-ng-c681905384="">Sign-in is not available yet</h1> aka getByRole('heading', { name: 'Sign-in is not available yet' })
+
+    Call log:
+      - Expect "toHaveText" getByRole('heading', { level: 1 }) with timeout 5000ms
+      - waiting for getByRole('heading', { level: 1 })
+
+
+      29 |   await page.locator('.private-card').click();
+      30 |   await expect(page).toHaveURL(/\/private\/login$/);
+    > 31 |   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sign-in is not available yet');
+         |                                                         ^
+      32 |   await page.getByRole('link', { name: 'Government Emergency Help' }).click();
+      33 |   await expect(page.getByRole('link', { name: 'Call 112', exact: true })).toBeVisible();
+      34 |   expect(apiCalls).toEqual([]);
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:31:57
+
+    Error Context: test-results\entry-PUB-02-private-path--3e149-ut-pretending-OTP-succeeded\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-PUB-02-private-path--3e149-ut-pretending-OTP-succeeded\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-PUB-02-private-path--3e149-ut-pretending-OTP-succeeded\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en ──────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 58
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#e9f5f5",
+    +               "contrastRatio": 4.36,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#057e83",
+    +               "fontSize": "12.0pt (16px)",
+    +               "fontWeight": "bold",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.36 (foreground color: #057e83, background color: #e9f5f5, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<span _ngcontent-ng-c681905384=\"\" class=\"language-symbol\">EN</span>",
+    +                 "target": Array [
+    +                   ".selected > .language-symbol",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.36 (foreground color: #057e83, background color: #e9f5f5, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+    +         "html": "<span _ngcontent-ng-c681905384=\"\" class=\"language-symbol\">EN</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".selected > .language-symbol",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      72 |         expect(await page.locator('main').evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+      73 |         const result = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
+    > 74 |         expect(result.violations).toEqual([]);
+         |                                   ^
+      75 |         if (width === 390) await page.screenshot({ path: `test-results/${locale}-${route === '/' ? 'entry' : route.slice(1)}.png`, fullPage: true });
+      76 |       }
+      77 |     }
+        at D:\kathir\namaste\ambulance-network\tests\e2e-public\entry.spec.ts:74:35
+
+    Error Context: test-results\entry-responsive-layouts-and-accessibility-in-en\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\entry-responsive-layouts-and-accessibility-in-en\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\entry-responsive-layouts-and-accessibility-in-en\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    tests\e2e-public\entry.spec.ts:17:1 › PUB-01 emergency shortcut skips language and returns to entry 
+    tests\e2e-public\entry.spec.ts:25:1 › PUB-02 private path remains unavailable without pretending OTP succeeded 
+    tests\e2e-public\entry.spec.ts:62:3 › responsive layouts and accessibility in en ───────────────
+  5 passed (34.4s)

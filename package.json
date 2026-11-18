@@ -1,0 +1,53 @@
+{
+  "name": "ambulance-network",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "build:ui": "ng build ui-core && ng build ui-mobile && ng build ui-web",
+    "build:public": "ng build public-mobile --configuration production",
+    "build:provider": "ng build provider-mobile --configuration production",
+    "build:admin": "ng build admin-web --configuration production",
+    "verify:frontend": "npm run build:ui && npm run build:public && npm run build:provider && npm run build:admin",
+    "verify:backend": "node tools/verify-backend.mjs",
+    "report:bundle-size": "node tools/report-bundle-size.mjs",
+    "start:public": "ng serve public-mobile --port 4200",
+    "start:provider": "ng serve provider-mobile --port 4201",
+    "start:admin": "ng serve admin-web --port 4202"
+  },
+  "private": true,
+  "packageManager": "npm@11.21.3",
+  "dependencies": {
+    "@angular/common": "^22.2.0",
+    "@angular/compiler": "^22.2.0",
+    "@angular/core": "^22.2.0",
+    "@angular/forms": "^22.2.0",
+    "@angular/platform-browser": "^22.2.0",
+    "@angular/router": "^22.2.0",
+    "@fontsource-variable/noto-sans-tamil": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@ionic/angular": "^9.0.12",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.2.7",
+    "@angular/cli": "^22.2.7",
+    "@angular/compiler-cli": "^22.2.0",
+    "@axe-core/playwright": "^4.14.0",
+    "@capacitor/cli": "^8.6.2",
+    "@playwright/test": "^1.65.1",
+    "jsdom": "^30.0.0",
+    "ng-packagr": "^22.2.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  },
+  "workspaces": [
+    "apps/public-mobile",
+    "apps/provider-mobile"
+  ]
+}

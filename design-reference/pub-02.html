@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ambulance Network - Signed-out Home</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#10263B',
+              800: '#15324D',
+            },
+            teal: {
+              primary: '#057E83',
+              badge: '#E6F6F0',
+              badgeDot: '#34A883',
+              badgeText: '#23735B',
+            },
+            hero: {
+              bg: '#D6EBF2',
+            },
+            emergency: {
+              bg: '#FFF0EE',
+              border: '#FED9D6',
+              tagBg: '#FFFFFF',
+              tagText: '#D63E32',
+              title: '#10263B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="base-typography">
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      background-color: #F8FAFC;
+    }
+  </style>
+</head>
+<body class="flex justify-center items-start min-h-screen sm:py-8">
+<!-- BEGIN: MobileContainer -->
+<!-- iPhone 390px fixed container -->
+<main class="w-[390px] min-h-[844px] bg-white text-[#10263B] shadow-2xl relative flex flex-col justify-between overflow-hidden sm:rounded-[44px]">
+<!-- BEGIN: TopSection -->
+<div class="w-full flex flex-col">
+<!-- BEGIN: StatusBar -->
+<div class="w-full px-7 pt-3.5 pb-2 flex justify-between items-center select-none text-[#10263B]" data-purpose="status-bar">
+<!-- Clock -->
+<span class="text-[15px] font-bold tracking-tight">9:41</span>
+<!-- Icons (Wifi, Cellular, Battery) -->
+<div class="flex items-center space-x-1.5">
+<!-- Wifi Icon -->
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+<path d="M12 4c-4.97 0-9.26 2.05-12 5.34l1.42 1.42C3.76 7.89 7.6 6 12 6s8.24 1.89 10.58 4.76L24 9.34C21.26 6.05 16.97 4 12 4zm0 4.5c-3.6 0-6.73 1.54-8.85 3.97l1.42 1.42C6.18 12.11 8.9 10.5 12 10.5s5.82 1.61 7.43 3.39l1.42-1.42C18.73 10.04 15.6 8.5 12 8.5zm0 4.5c-2.22 0-4.18 1-5.5 2.56l5.5 6.44 5.5-6.44C16.18 14 14.22 13 12 13z"></path>
+</svg>
+<!-- Battery Icon -->
+<div class="w-6 h-[11.5px] border-[1.5px] border-[#10263B] rounded-[3.5px] p-[1px] flex items-center relative">
+<div class="h-full w-[15px] bg-[#10263B] rounded-[1px]"></div>
+<div class="absolute -right-[3px] w-[2px] h-[4.5px] bg-[#10263B] rounded-r-[1px]"></div>
+</div>
+</div>
+</div>
+<!-- END: StatusBar -->
+<!-- BEGIN: AppHeader -->
+<header class="px-6 pt-3 pb-3 flex justify-between items-center" data-purpose="app-header">
+<!-- Logo and App Name -->
+<div class="flex items-center space-x-3">
+<div class="w-12 h-12 bg-[#057E83] rounded-2xl flex items-center justify-center shadow-sm">
+<!-- Medical Cross & Ambulance Vector -->
+<svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14V7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v10H3" stroke-width="1.8" fill="none"></path><path d="M16 8h3.2a2 2 0 0 1 1.7 1l2.1 3.5a2 2 0 0 1 .3 1V17h-7.3" stroke-width="1.8" fill="none"></path><path d="M17 11h4" stroke-width="1.5"></path><circle cx="7" cy="17" r="2.5" stroke-width="1.8" fill="currentColor"></circle><circle cx="17" cy="17" r="2.5" stroke-width="1.8" fill="currentColor"></circle><path d="M7 8v4m-2-2h4" stroke-width="1.8"></path></svg>
+</div>
+<div class="flex flex-col">
+<span class="text-[17px] font-extrabold tracking-wider leading-none text-[#10263B]">AMBULANCE</span>
+<span class="text-[13px] font-bold tracking-widest text-[#057E83] mt-1">NETWORK</span>
+</div>
+</div>
+<!-- Language Selector Pill -->
+<div class="flex items-center border border-slate-200/90 rounded-full px-3.5 py-1.5 space-x-1.5 cursor-pointer bg-white">
+<span class="text-xs font-bold text-[#10263B]">EN</span>
+<svg class="w-3 h-3 text-[#10263B]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+<path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</header>
+<!-- END: AppHeader -->
+<!-- BEGIN: ContentArea -->
+<div class="px-6 pt-3">
+<!-- Context Badge -->
+<div class="inline-flex items-center gap-1.5 bg-[#E6F5F0] rounded-full px-3.5 py-1 mb-4">
+<span class="w-2 h-2 rounded-full bg-[#2E9B79]"></span>
+<span class="text-[11px] font-bold tracking-wider text-[#23735B] uppercase">HELP, WHEN IT MATTERS</span>
+</div>
+<!-- Hero Headline -->
+<h1 class="text-[34px] font-extrabold text-[#10263B] leading-[1.12] tracking-[-0.03em] mb-2.5">
+          Help is closer<br>than you think<span class="text-[#10263B]">.</span>
+</h1>
+<!-- Subtitle -->
+<p class="text-[14px] text-[#556977] leading-relaxed mb-5">
+          Choose how you want to get help.<br>Emergency calling is always available.
+        </p>
+<!-- BEGIN: HeroGraphic -->
+<div class="w-full h-[142px] bg-[#D4EBF1] rounded-3xl relative overflow-hidden flex items-end justify-center mb-4" data-purpose="hero-illustration">
+<!-- Background Horizon & Track line -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" fill="none" viewBox="0 0 342 142">
+<!-- Ground curve/horizon -->
+<path d="M0 118C80 115 260 115 342 118V142H0V118Z" fill="#C2E2EB" opacity="0.6"></path>
+<!-- Motion dashed trail behind the ambulance -->
+<path d="M15 106C55 100 85 96 110 96" stroke="#9CCCD8" stroke-dasharray="4 5" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M260 92C290 98 320 102 335 104" stroke="#9CCCD8" stroke-dasharray="4 5" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+<!-- Floating Plus Emblem on Top Right -->
+<div class="absolute right-10 top-3.5 w-11 h-11 bg-white/70 backdrop-blur-xs rounded-full flex items-center justify-center shadow-xs">
+<svg class="w-6 h-6 text-[#459BAA]" fill="none" stroke="currentColor" stroke-width="3.2" viewBox="0 0 24 24">
+<path d="M12 4v16m8-8H4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<!-- Stylized Ambulance Vector Graphic -->
+<div class="relative w-[210px] h-[98px] mb-2">
+<svg class="w-full h-full" fill="none" viewBox="0 0 220 100">
+<!-- Ambulance Main Body (White) -->
+<path d="M14 26C14 19.37 19.37 14 26 14H134C140.63 14 146 19.37 146 26V74C146 74 146 75 145 75H14C14 75 14 74 14 74V26Z" fill="white" stroke="#135D68" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<!-- Ambulance Front Cab -->
+<path d="M146 32L168 32C172 32 176 34.5 178 38.5L192 62C193 63.5 193 66 193 68V74H146V32Z" fill="white" stroke="#135D68" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<!-- Front Window -->
+<path d="M152 38H165C168 38 170 39.5 171.5 42L182 58H152V38Z" fill="#C5E6EE"></path>
+<!-- Red Cross on ambulance body -->
+<rect fill="#D33F34" height="24" rx="2" width="8" x="74" y="27"></rect>
+<rect fill="#D33F34" height="8" rx="2" width="24" x="66" y="35"></rect>
+<!-- Left Wheel -->
+<circle cx="56" cy="76" fill="#132E3F" r="13"></circle>
+<circle cx="56" cy="76" fill="white" r="5"></circle>
+<!-- Right Wheel -->
+<circle cx="164" cy="76" fill="#132E3F" r="13"></circle>
+<circle cx="164" cy="76" fill="white" r="5"></circle>
+<!-- Ground Contact Cutouts (so wheel aligns seamlessly) -->
+<line stroke="#135D68" stroke-linecap="round" stroke-width="3" x1="26" x2="43" y1="75" y2="75"></line>
+<line stroke="#135D68" stroke-linecap="round" stroke-width="3" x1="69" x2="151" y1="75" y2="75"></line>
+<line stroke="#135D68" stroke-linecap="round" stroke-width="3" x1="177" x2="194" y1="75" y2="75"></line>
+</svg>
+</div>
+</div>
+<!-- END: HeroGraphic -->
+<!-- BEGIN: ActionCards -->
+<div class="space-y-3">
+<!-- Primary Action Card 1: Government Help -->
+<div class="bg-[#FFF1EE] border border-[#FEDCD7] rounded-2xl p-4 flex flex-col justify-between shadow-[0_2px_8px_rgba(214,62,50,0.04)] cursor-pointer min-h-[114px]" data-purpose="government-help-card">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-3.5">
+      <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shadow-xs shrink-0"><svg class="w-6 h-6 text-[#D63E32]" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm0 2.24l6 2.25v4.6c0 4.08-2.61 7.85-6 8.87-3.39-1.02-6-4.79-6-8.87V6.49l6-2.25zM11 7h2v3h3v2h-3v3h-2v-3H8v-2h3V7z" fill="currentColor"></path></svg></div>
+      <div class="flex flex-col">
+        <span class="text-[10px] font-extrabold tracking-wider text-[#D63E32] uppercase leading-none mb-1">PUBLIC EMERGENCY SERVICE</span>
+        <span class="text-[17px] font-bold text-[#10263B] leading-tight">Government Help</span>
+        <span class="text-[12px] text-[#556977] font-medium mt-0.5 leading-tight">Call 112 or available 108</span>
+      </div>
+    </div>
+    <div class="pr-1 shrink-0 flex items-center">
+      <svg class="w-5 h-5 text-[#D63E32]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+    </div>
+  </div>
+  <div class="mt-2.5 self-start bg-white/95 rounded-full px-3 py-1 shadow-2xs border border-[#FEDCD7]/50 inline-flex items-center">
+    <span class="text-[9.5px] font-extrabold tracking-wide text-[#D63E32] uppercase leading-none">NO LOGIN NEEDED</span>
+  </div>
+</div>
+<!-- Primary Action Card 2: Private Ambulance -->
+<div class="bg-[#10263B] text-white rounded-2xl p-4 flex items-center justify-between shadow-lg cursor-pointer min-h-[114px]" data-purpose="private-ambulance-card">
+  <div class="flex items-center space-x-3.5">
+    <div class="w-12 h-12 bg-[#1E3B54] rounded-2xl flex items-center justify-center shrink-0"><svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14V7a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v10H3" stroke-width="1.8" fill="none"></path><path d="M16 8h3.2a2 2 0 0 1 1.7 1l2.1 3.5a2 2 0 0 1 .3 1V17h-7.3" stroke-width="1.8" fill="none"></path><path d="M17 11h4" stroke-width="1.5"></path><circle cx="7" cy="17" r="2.5" stroke-width="1.8" fill="currentColor"></circle><circle cx="17" cy="17" r="2.5" stroke-width="1.8" fill="currentColor"></circle><path d="M7 8v4m-2-2h4" stroke-width="1.8"></path></svg></div>
+    <div class="flex flex-col">
+      <span class="text-[17px] font-bold text-white leading-tight">Private Ambulance</span>
+      <span class="text-[12px] text-[#A2B5C6] font-normal mt-1 leading-snug">Find verified private providers</span>
+      <span class="text-[11px] text-[#7E96AA] font-normal mt-0.5 leading-snug">Mobile OTP required</span>
+    </div>
+  </div>
+  <div class="pr-1 shrink-0 flex items-center">
+    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+  </div>
+</div>
+</div>
+<!-- END: ActionCards -->
+</div>
+<!-- END: ContentArea -->
+</div>
+<!-- END: TopSection -->
+<!-- BEGIN: FooterDisclaimer -->
+<footer class="px-6 py-5 flex items-center space-x-2.5" data-purpose="footer-disclaimer">
+<!-- Shield info icon -->
+<svg class="w-4 h-4 text-[#758A99] shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+<line x1="12" x2="12" y1="8" y2="12"></line>
+<line x1="12" x2="12.01" y1="16" y2="16"></line>
+</svg>
+<span class="text-[11.5px] text-[#697D8C] tracking-tight">This app doesn't dispatch government ambulances.</span>
+</footer>
+<!-- END: FooterDisclaimer -->
+</main>
+<!-- END: MobileContainer -->
+
+
+</body></html>

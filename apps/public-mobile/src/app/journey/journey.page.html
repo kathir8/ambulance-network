@@ -1,0 +1,16 @@
+<ion-content>
+  <div class="journey-shell" [attr.lang]="locale.language()">
+    <header><strong>{{ locale.text('journey.brand') }}</strong><a anButton variant="icon" routerLink="/private/account" [attr.aria-label]="locale.text('journey.account')"><span class="avatar"><an-icon name="person" /></span></a></header>
+    <main>
+      <section class="welcome"><span class="badge"><i></i>{{ locale.text('journey.network') }}</span><h1>{{ locale.text('journey.welcome') }}</h1><p>{{ locale.text('journey.intro') }}</p></section>
+      <an-emergency-help />
+      <section aria-labelledby="journey-title"><h2 id="journey-title">{{ locale.text('journey.bookPrivate') }}</h2><p class="caption">{{ locale.text('journey.selectType') }}</p>
+        <div class="choices">@for (choice of choices; track choice.id) {
+          <an-choice-card [label]="locale.text(choice.label)" [description]="locale.text(choice.description)" [tag]="locale.text(choice.tag)" [tone]="choice.tone" (chosen)="select(choice.id)"><an-icon cardIcon [name]="choice.icon" /></an-choice-card>
+        }</div>
+      </section>
+      <a anButton variant="custom" class="bookings" routerLink="/private/bookings" [queryParams]="{filter: 'active'}"><span class="booking-icon"><an-icon name="bookings" /></span><span class="copy"><strong>{{ locale.text('journey.myBookings') }}</strong><span class="caption">{{ locale.text('journey.bookingUpdates') }}</span></span><an-icon /></a>
+      <footer><an-icon name="verified" /><p class="caption">{{ locale.text('journey.disclaimer') }}</p></footer>
+    </main>
+  </div>
+</ion-content>

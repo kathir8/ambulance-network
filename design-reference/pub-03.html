@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PUB-03 — Government Emergency Help</title>
+<!-- Tailwind CSS CDN with forms and container queries plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#10263B',
+              red: '#C93434',
+              'red-subtle': '#FFF0F0',
+              'mint-bg': '#E2F3F0',
+              'mint-text': '#147669',
+              muted: '#6B7A8B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="base-styling">
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      background-color: #f1f5f9;
+    }
+  </style>
+</head>
+<body class="flex justify-center items-center min-h-screen p-0 sm:p-4">
+<!-- BEGIN: PhoneContainer -->
+<!-- Outer wrapper replicating the 390x844 iOS viewport -->
+<div class="w-full max-w-[390px] min-h-[844px] bg-white text-slate-800 flex flex-col justify-between shadow-2xl relative overflow-hidden sm:rounded-[40px] border border-slate-100" data-purpose="mobile-screen-container">
+<div class="flex flex-col">
+<!-- BEGIN: StatusBar -->
+<!-- iOS top status bar -->
+<div class="pt-3 px-7 flex justify-between items-center text-sm font-semibold text-slate-900 tracking-tight" data-purpose="status-bar">
+<span>9:41</span>
+<div class="flex items-center space-x-1.5">
+<!-- Wifi Icon -->
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24">
+<path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98A16.88 16.88 0 0 0 12 4zm0 3.2c3.78 0 7.21 1.48 9.77 3.91L12 19.16 2.23 11.11A13.66 13.66 0 0 1 12 7.2z"></path>
+</svg>
+<!-- Battery Icon -->
+<div class="w-6 h-3 border border-slate-900 rounded-[3px] p-[1px] flex items-center">
+<div class="w-full h-full bg-slate-900 rounded-[1.5px]"></div>
+</div>
+</div>
+</div>
+<!-- END: StatusBar -->
+<!-- BEGIN: NavigationBar -->
+<header class="px-6 pt-5 pb-3 flex items-center justify-between" data-purpose="top-navigation">
+<div class="flex items-center space-x-2">
+<!-- Back Chevron -->
+<button aria-label="Go back" class="p-1 -ml-1 text-[#10263B] hover:opacity-75 transition-opacity" type="button">
+<svg class="w-5 h-5 stroke-[2.5]" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<h1 class="text-lg font-bold text-[#10263B] tracking-tight">Emergency services</h1>
+</div>
+<span class="text-xs font-semibold text-slate-400 tracking-wider uppercase">INDIA</span>
+</header>
+<!-- END: NavigationBar -->
+<!-- BEGIN: MainContent -->
+<main class="px-6 pt-4 space-y-4">
+<!-- BEGIN: HeroSection -->
+<section class="space-y-3" data-purpose="hero-header">
+<!-- Shield badge icon -->
+<div class="w-12 h-12 rounded-2xl bg-[#FFEAEA] flex items-center justify-center">
+<svg class="w-6 h-6 text-[#C93434]" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M12 8v8m-4-4h8" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<!-- Screen Titles -->
+<div>
+<h2 class="text-[30px] font-extrabold text-[#10263B] leading-[1.15] tracking-tight">
+              Government<br/>Emergency Help
+            </h2>
+<p class="text-[14px] text-slate-500 font-normal mt-2 leading-relaxed max-w-[280px]">
+              For urgent medical assistance, call an official emergency number directly.
+            </p>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: CallInfoBanner -->
+<section class="bg-[#E4F4F1] rounded-2xl p-4 flex items-center space-x-3.5" data-purpose="phone-info-banner">
+<!-- Phone handset icon -->
+<div class="text-[#127A71] flex-shrink-0">
+<svg class="w-6 h-6 transform rotate-6" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<h3 class="text-sm font-bold text-[#10263B] leading-tight">Call from your phone</h3>
+<p class="text-xs text-slate-500 mt-0.5 font-normal">No account, OTP or app booking needed</p>
+</div>
+</section>
+<!-- END: CallInfoBanner -->
+<!-- BEGIN: EmergencyCallingCards -->
+<!-- Card 1: National Emergency Number 112 -->
+<div class="bg-[#C93434] text-white rounded-2xl p-4 sm:p-5 flex items-center justify-between min-h-[118px] shadow-sm" data-purpose="emergency-card-112">
+<div class="flex flex-col justify-between h-full space-y-1">
+<span class="text-[10px] font-bold tracking-wider uppercase text-white/85">
+              NATIONAL EMERGENCY NUMBER
+            </span>
+<div class="text-4xl font-black tracking-tight leading-none text-white my-0.5">
+              112
+            </div>
+<span class="text-xs font-normal text-white/85">
+              Available across India
+            </span>
+</div>
+<!-- Call Action Button -->
+<a aria-label="Call 112" class="bg-white text-[#C93434] font-bold text-sm px-4 py-2.5 rounded-full flex items-center space-x-1.5 shadow-md active:scale-95 transition-transform" href="tel:112">
+<svg class="w-4 h-4 text-[#C93434] fill-current" viewbox="0 0 24 24">
+<path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.4-5.1-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.4-1.1-.6-2.3-.6-3.5 0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1 0 9.4 7.6 17 17 17 .6 0 1-.4 1-1v-3.5c0-.6-.4-1-1-1zM5 5h2.1c.2.7.4 1.4.7 2.1l-1.2 1.2c-.6-1.1-1.1-2.2-1.6-3.3zm14 14c-1.1-.5-2.2-1-3.3-1.6l1.2-1.2c.7.3 1.4.5 2.1.7V19z"></path>
+</svg>
+<span class="tracking-wide text-xs font-extrabold">CALL</span>
+</a>
+</div>
+<!-- Card 2: Ambulance Tamil Nadu 108 -->
+<div class="bg-white border border-[#F3CDCD] rounded-2xl p-4 sm:p-5 flex items-center justify-between min-h-[118px] shadow-sm" data-purpose="emergency-card-108">
+<div class="flex flex-col justify-between h-full space-y-1">
+<span class="text-[10px] font-bold tracking-wider uppercase text-[#C93434]">
+              AMBULANCE · TAMIL NADU
+            </span>
+<div class="text-4xl font-black tracking-tight leading-none text-[#10263B] my-0.5">
+              108
+            </div>
+<span class="text-xs font-normal text-slate-500">
+              Where this service is available
+            </span>
+</div>
+<!-- Call Action Button -->
+<a aria-label="Call 108" class="bg-[#FFF0F0] text-[#C93434] font-bold text-sm px-4 py-2.5 rounded-full flex items-center space-x-1.5 active:scale-95 transition-transform" href="tel:108">
+<svg class="w-4 h-4 text-[#C93434] fill-current" viewbox="0 0 24 24">
+<path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.4-5.1-3.8-6.6-6.6l2.2-2.2c.3-.3.4-.7.2-1-.4-1.1-.6-2.3-.6-3.5 0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1 0 9.4 7.6 17 17 17 .6 0 1-.4 1-1v-3.5c0-.6-.4-1-1-1zM5 5h2.1c.2.7.4 1.4.7 2.1l-1.2 1.2c-.6-1.1-1.1-2.2-1.6-3.3zm14 14c-1.1-.5-2.2-1-3.3-1.6l1.2-1.2c.7.3 1.4.5 2.1.7V19z"></path>
+</svg>
+<span class="tracking-wide text-xs font-extrabold">CALL</span>
+</a>
+</div>
+<!-- END: EmergencyCallingCards -->
+<!-- BEGIN: Disclaimers -->
+<section class="pt-1 space-y-3" data-purpose="safety-disclaimers">
+<!-- Dialler info note -->
+<div class="flex items-start space-x-2.5">
+<div class="text-slate-500 mt-0.5 flex-shrink-0">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M12 9v6m-3-3h6" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<h4 class="text-xs font-bold text-[#10263B] leading-tight">Opens your phone's dialler.</h4>
+<p class="text-[11px] leading-snug text-slate-500 mt-0.5 font-normal">
+                This app cannot confirm the call connected or whether an ambulance was dispatched.
+              </p>
+</div>
+</div>
+</section>
+<!-- END: Disclaimers -->
+</main>
+<!-- END: MainContent -->
+</div>
+<!-- BEGIN: FooterNote -->
+<!-- Bottom network cautionary notice -->
+<footer class="px-6 pb-6 pt-2 text-center" data-purpose="footer-notice">
+<p class="text-[11px] text-slate-500 font-normal">
+        If your phone network is unavailable, calls may fail.
+      </p>
+<!-- Bottom home indicator bar for iOS -->
+<div aria-hidden="true" class="w-32 h-1 bg-slate-200 rounded-full mx-auto mt-4"></div>
+</footer>
+<!-- END: FooterNote -->
+</div>
+<!-- END: PhoneContainer -->
+</body></html>

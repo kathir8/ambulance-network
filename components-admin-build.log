@@ -1,0 +1,20 @@
+
+> ambulance-network@0.0.0 build:admin
+> ng build admin-web --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names              |  Raw size | Estimated transfer size
+chunk-OL5ZBZP4.js   | -                  | 117.47 kB |                35.08 kB
+main-W26NQX6X.js    | main               |  82.99 kB |                21.20 kB
+styles-JVIUO5OQ.css | styles             | 831 bytes |               831 bytes
+
+                    | Initial total      | 201.29 kB |                57.11 kB
+
+Lazy chunk files    | Names              |  Raw size | Estimated transfer size
+chunk-B6TKW7NT.js   | scaffold-home-page |   5.51 kB |                 1.86 kB
+
+Application bundle generation complete. [5.162 seconds] - 2026-11-18T04:42:13.623Z
+
+Output location: D:\kathir\namaste\ambulance-network\dist\admin-web
+

@@ -1,0 +1,103 @@
+
+> ambulance-network@0.0.0 build:ui
+> ng build ui-core && ng build ui-mobile && ng build ui-web
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-core'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+√ Generating FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-core
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-core
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-core
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T04:40:56.960Z - Time: 3247ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-mobile'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-mobile
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-mobile
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-mobile
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T04:40:59.175Z - Time: 767ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-web'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-web
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-web
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-web
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T04:41:00.870Z - Time: 672ms
+
+
+> ambulance-network@0.0.0 build:public
+> ng build public-mobile --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-5HKIM7UH.js    | main          | 493.77 kB |               122.59 kB
+chunk-BwKuaZ-X.js   | -             |  39.18 kB |                13.43 kB
+styles-IISSEXUR.css | styles        |  15.21 kB |                 3.35 kB
+chunk-4eimcmyn.js   | -             |   2.65 kB |                 1.04 kB
+chunk-TmdwHrdN.js   | -             | 727 bytes |               727 bytes
+
+                    | Initial total | 551.54 kB |               141.14 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-DGD_e_sU.js   | p-CGPlqk2U    |   4.86 kB |                 1.95 kB
+chunk-Cy-1wlBl.js   | p-BAId-lif    |   1.65 kB |               751 bytes
+chunk-1WgjXSTw.js   | p-BmVRXR1y    | 933 bytes |               933 bytes
+chunk-B-Rm0hi5.js   | p-CvJCRpUX    | 645 bytes |               645 bytes
+chunk-C6v8Zj2H.js   | p-BjZLJLiN    | 482 bytes |               482 bytes
+chunk-CRMIhIVk.js   | p-Cu22S_Bl    | 156 bytes |               156 bytes
+chunk-CUyVSDeO.js   | p-D7-vHX0A    | 135 bytes |               135 bytes
+chunk-4RGRIPWB.js   | p-D0YpjgON    | 127 bytes |               127 bytes
+chunk-DDC-2PpS.js   | p-BbKlaMtT    | 110 bytes |               110 bytes
+chunk-B9xEMLUI.js   | p-DJGnlsxd    | 102 bytes |               102 bytes
+
+Application bundle generation complete. [3.281 seconds] - 2026-11-18T04:41:05.191Z
+
+Output location: D:\kathir\namaste\ambulance-network\dist\public-mobile
+

@@ -1,0 +1,469 @@
+
+> ambulance-network@0.0.0 verify:frontend
+> npm run build:ui && npm run build:public && npm run build:provider && npm run build:admin
+
+
+> ambulance-network@0.0.0 build:ui
+> ng build ui-core && ng build ui-mobile && ng build ui-web
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-core'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-core
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-core
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-core
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:52:45.210Z - Time: 1731ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-mobile'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-mobile
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-mobile
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-mobile
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:52:47.446Z - Time: 1024ms
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point 'ui-web'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+√ Compiling with Angular sources in partial compilation mode.
+- Writing FESM and DTS bundles
+√ Writing FESM and DTS bundles
+- Copying assets
+√ Copying assets
+- Writing package manifest
+√ Writing package manifest
+√ Built ui-web
+
+------------------------------------------------------------------------------
+Built Angular Package
+- from: D:/kathir/namaste/ambulance-network/libs/ui-web
+- to:   D:/kathir/namaste/ambulance-network/dist/ui-web
+------------------------------------------------------------------------------
+
+Build at: 2026-11-18T03:52:49.646Z - Time: 1042ms
+
+
+> ambulance-network@0.0.0 build:public
+> ng build public-mobile --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-IOPPIULN.js    | main          | 401.41 kB |               102.92 kB
+chunk-BwKuaZ-X.js   | -             |  39.18 kB |                13.43 kB
+styles-IISSEXUR.css | styles        |  15.21 kB |                 3.35 kB
+chunk-4eimcmyn.js   | -             |   2.65 kB |                 1.04 kB
+chunk-TmdwHrdN.js   | -             | 727 bytes |               727 bytes
+
+                    | Initial total | 459.18 kB |               121.46 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-QmLPKgJV.js   | p-CGPlqk2U    |   4.86 kB |                 1.95 kB
+chunk-Cy-1wlBl.js   | p-BAId-lif    |   1.65 kB |               751 bytes
+chunk-1WgjXSTw.js   | p-BmVRXR1y    | 933 bytes |               933 bytes
+chunk-BbQ3gh60.js   | p-CvJCRpUX    | 645 bytes |               645 bytes
+chunk-DvLrXt0B.js   | p-BjZLJLiN    | 482 bytes |               482 bytes
+chunk-Bf5U7S6M.js   | p-Cu22S_Bl    | 156 bytes |               156 bytes
+chunk-DMxaO9Vm.js   | p-D7-vHX0A    | 135 bytes |               135 bytes
+chunk-4RGRIPWB.js   | p-D0YpjgON    | 127 bytes |               127 bytes
+chunk-DnXjH3uY.js   | p-BbKlaMtT    | 110 bytes |               110 bytes
+chunk-CGpR9pvk.js   | p-DJGnlsxd    | 102 bytes |               102 bytes
+
+Application bundle generation complete. [6.838 seconds] - 2026-11-18T03:52:57.809Z
+
+▲ [WARNING] apps/public-mobile/src/app/entry/entry.page.scss exceeded maximum budget. Budget 4.00 kB was not met by 3.34 kB with a total of 7.34 kB.
+
+
+Output location: D:\kathir\namaste\ambulance-network\dist\public-mobile
+
+
+> ambulance-network@0.0.0 build:provider
+> ng build provider-mobile --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names              |  Raw size | Estimated transfer size
+main-QH7K7M2A.js    | main               | 376.46 kB |                94.89 kB
+chunk-BwKuaZ-X.js   | -                  |  39.18 kB |                13.43 kB
+styles-2OIIIDS5.css | styles             |  14.70 kB |                 3.15 kB
+chunk-4eimcmyn.js   | -                  |   2.65 kB |                 1.04 kB
+chunk-TmdwHrdN.js   | -                  | 727 bytes |               727 bytes
+chunk-C-Yue-Ew.js   | -                  | 555 bytes |               555 bytes
+
+                    | Initial total      | 434.28 kB |               113.80 kB
+
+Lazy chunk files    | Names              |  Raw size | Estimated transfer size
+chunk-jS3_hYRQ.js   | p-CGPlqk2U         |   4.90 kB |                 1.96 kB
+chunk-Cy-1wlBl.js   | p-BAId-lif         |   1.65 kB |               751 bytes
+chunk-1WgjXSTw.js   | p-BmVRXR1y         | 933 bytes |               933 bytes
+chunk-B7rxoqY7.js   | scaffold-home-page | 871 bytes |               871 bytes
+chunk-DNtfR_rI.js   | p-CvJCRpUX         | 645 bytes |               645 bytes
+chunk-Be922c-W.js   | p-BjZLJLiN         | 482 bytes |               482 bytes
+chunk-BKrDllIF.js   | p-D7-vHX0A         | 163 bytes |               163 bytes
+chunk-BwnAMg0j.js   | p-Cu22S_Bl         | 161 bytes |               161 bytes
+chunk-4RGRIPWB.js   | p-D0YpjgON         | 127 bytes |               127 bytes
+chunk-BXVUFMIC.js   | p-BbKlaMtT         | 110 bytes |               110 bytes
+chunk-cvl0w0We.js   | p-DJGnlsxd         | 102 bytes |               102 bytes
+
+Application bundle generation complete. [9.998 seconds] - 2026-11-18T03:53:11.236Z
+
+Output location: D:\kathir\namaste\ambulance-network\dist\provider-mobile
+
+
+> ambulance-network@0.0.0 build:admin
+> ng build admin-web --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names              |  Raw size | Estimated transfer size
+chunk-XTJMDRY3.js   | -                  | 122.47 kB |                36.69 kB
+main-VFLC6D7W.js    | main               |  82.99 kB |                21.19 kB
+styles-JVIUO5OQ.css | styles             | 831 bytes |               831 bytes
+
+                    | Initial total      | 206.29 kB |                58.70 kB
+
+Lazy chunk files    | Names              |  Raw size | Estimated transfer size
+chunk-VSJSGVXW.js   | scaffold-home-page |   4.95 kB |                 1.72 kB
+
+Application bundle generation complete. [5.259 seconds] - 2026-11-18T03:53:19.447Z
+
+Output location: D:\kathir\namaste\ambulance-network\dist\admin-web
+
+
+> dotnet new sln --name Ambulance.Accounts --format sln
+The template "Solution File" was created successfully.
+
+
+> dotnet new webapi --name Ambulance.Accounts.Api --output src/Ambulance.Accounts.Api --framework net10.0 --no-restore
+The template "ASP.NET Core Web API" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Accounts.Application --output src/Ambulance.Accounts.Application --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Accounts.Domain --output src/Ambulance.Accounts.Domain --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Accounts.Infrastructure --output src/Ambulance.Accounts.Infrastructure --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new xunit --name Ambulance.Accounts.UnitTests --output tests/Ambulance.Accounts.UnitTests --framework net10.0 --no-restore
+The template "xUnit Test Project" was created successfully.
+
+
+> dotnet sln Ambulance.Accounts.sln add src/Ambulance.Accounts.Api/Ambulance.Accounts.Api.csproj
+Project `src\Ambulance.Accounts.Api\Ambulance.Accounts.Api.csproj` added to the solution.
+
+> dotnet sln Ambulance.Accounts.sln add src/Ambulance.Accounts.Application/Ambulance.Accounts.Application.csproj
+Project `src\Ambulance.Accounts.Application\Ambulance.Accounts.Application.csproj` added to the solution.
+
+> dotnet sln Ambulance.Accounts.sln add src/Ambulance.Accounts.Domain/Ambulance.Accounts.Domain.csproj
+Project `src\Ambulance.Accounts.Domain\Ambulance.Accounts.Domain.csproj` added to the solution.
+
+> dotnet sln Ambulance.Accounts.sln add src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj
+Project `src\Ambulance.Accounts.Infrastructure\Ambulance.Accounts.Infrastructure.csproj` added to the solution.
+
+> dotnet sln Ambulance.Accounts.sln add tests/Ambulance.Accounts.UnitTests/Ambulance.Accounts.UnitTests.csproj
+Project `tests\Ambulance.Accounts.UnitTests\Ambulance.Accounts.UnitTests.csproj` added to the solution.
+
+> dotnet add src/Ambulance.Accounts.Application/Ambulance.Accounts.Application.csproj reference src/Ambulance.Accounts.Domain/Ambulance.Accounts.Domain.csproj
+Reference `..\Ambulance.Accounts.Domain\Ambulance.Accounts.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj reference src/Ambulance.Accounts.Application/Ambulance.Accounts.Application.csproj
+Reference `..\Ambulance.Accounts.Application\Ambulance.Accounts.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj reference src/Ambulance.Accounts.Domain/Ambulance.Accounts.Domain.csproj
+Reference `..\Ambulance.Accounts.Domain\Ambulance.Accounts.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Accounts.Api/Ambulance.Accounts.Api.csproj reference src/Ambulance.Accounts.Application/Ambulance.Accounts.Application.csproj
+Reference `..\Ambulance.Accounts.Application\Ambulance.Accounts.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Accounts.Api/Ambulance.Accounts.Api.csproj reference src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj
+Reference `..\Ambulance.Accounts.Infrastructure\Ambulance.Accounts.Infrastructure.csproj` added to the project.
+
+> dotnet add tests/Ambulance.Accounts.UnitTests/Ambulance.Accounts.UnitTests.csproj reference src/Ambulance.Accounts.Domain/Ambulance.Accounts.Domain.csproj
+Reference `..\..\src\Ambulance.Accounts.Domain\Ambulance.Accounts.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' into project 'src/Ambulance.Accounts.Infrastructure/Ambulance.Accounts.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Infrastructure\Ambulance.Accounts.Infrastructure.csproj'.
+
+> dotnet new sln --name Ambulance.Registry --format sln
+The template "Solution File" was created successfully.
+
+
+> dotnet new webapi --name Ambulance.Registry.Api --output src/Ambulance.Registry.Api --framework net10.0 --no-restore
+The template "ASP.NET Core Web API" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Registry.Application --output src/Ambulance.Registry.Application --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Registry.Domain --output src/Ambulance.Registry.Domain --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Registry.Infrastructure --output src/Ambulance.Registry.Infrastructure --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new xunit --name Ambulance.Registry.UnitTests --output tests/Ambulance.Registry.UnitTests --framework net10.0 --no-restore
+The template "xUnit Test Project" was created successfully.
+
+
+> dotnet sln Ambulance.Registry.sln add src/Ambulance.Registry.Api/Ambulance.Registry.Api.csproj
+Project `src\Ambulance.Registry.Api\Ambulance.Registry.Api.csproj` added to the solution.
+
+> dotnet sln Ambulance.Registry.sln add src/Ambulance.Registry.Application/Ambulance.Registry.Application.csproj
+Project `src\Ambulance.Registry.Application\Ambulance.Registry.Application.csproj` added to the solution.
+
+> dotnet sln Ambulance.Registry.sln add src/Ambulance.Registry.Domain/Ambulance.Registry.Domain.csproj
+Project `src\Ambulance.Registry.Domain\Ambulance.Registry.Domain.csproj` added to the solution.
+
+> dotnet sln Ambulance.Registry.sln add src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj
+Project `src\Ambulance.Registry.Infrastructure\Ambulance.Registry.Infrastructure.csproj` added to the solution.
+
+> dotnet sln Ambulance.Registry.sln add tests/Ambulance.Registry.UnitTests/Ambulance.Registry.UnitTests.csproj
+Project `tests\Ambulance.Registry.UnitTests\Ambulance.Registry.UnitTests.csproj` added to the solution.
+
+> dotnet add src/Ambulance.Registry.Application/Ambulance.Registry.Application.csproj reference src/Ambulance.Registry.Domain/Ambulance.Registry.Domain.csproj
+Reference `..\Ambulance.Registry.Domain\Ambulance.Registry.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj reference src/Ambulance.Registry.Application/Ambulance.Registry.Application.csproj
+Reference `..\Ambulance.Registry.Application\Ambulance.Registry.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj reference src/Ambulance.Registry.Domain/Ambulance.Registry.Domain.csproj
+Reference `..\Ambulance.Registry.Domain\Ambulance.Registry.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Registry.Api/Ambulance.Registry.Api.csproj reference src/Ambulance.Registry.Application/Ambulance.Registry.Application.csproj
+Reference `..\Ambulance.Registry.Application\Ambulance.Registry.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Registry.Api/Ambulance.Registry.Api.csproj reference src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj
+Reference `..\Ambulance.Registry.Infrastructure\Ambulance.Registry.Infrastructure.csproj` added to the project.
+
+> dotnet add tests/Ambulance.Registry.UnitTests/Ambulance.Registry.UnitTests.csproj reference src/Ambulance.Registry.Domain/Ambulance.Registry.Domain.csproj
+Reference `..\..\src\Ambulance.Registry.Domain\Ambulance.Registry.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' into project 'src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\registry-api\src\Ambulance.Registry.Infrastructure\Ambulance.Registry.Infrastructure.csproj'.
+
+> dotnet add src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite' into project 'src/Ambulance.Registry.Infrastructure/Ambulance.Registry.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\registry-api\src\Ambulance.Registry.Infrastructure\Ambulance.Registry.Infrastructure.csproj'.
+
+> dotnet new sln --name Ambulance.Coordination --format sln
+The template "Solution File" was created successfully.
+
+
+> dotnet new webapi --name Ambulance.Coordination.Api --output src/Ambulance.Coordination.Api --framework net10.0 --no-restore
+The template "ASP.NET Core Web API" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Coordination.Application --output src/Ambulance.Coordination.Application --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Coordination.Domain --output src/Ambulance.Coordination.Domain --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Coordination.Infrastructure --output src/Ambulance.Coordination.Infrastructure --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new xunit --name Ambulance.Coordination.UnitTests --output tests/Ambulance.Coordination.UnitTests --framework net10.0 --no-restore
+The template "xUnit Test Project" was created successfully.
+
+
+> dotnet sln Ambulance.Coordination.sln add src/Ambulance.Coordination.Api/Ambulance.Coordination.Api.csproj
+Project `src\Ambulance.Coordination.Api\Ambulance.Coordination.Api.csproj` added to the solution.
+
+> dotnet sln Ambulance.Coordination.sln add src/Ambulance.Coordination.Application/Ambulance.Coordination.Application.csproj
+Project `src\Ambulance.Coordination.Application\Ambulance.Coordination.Application.csproj` added to the solution.
+
+> dotnet sln Ambulance.Coordination.sln add src/Ambulance.Coordination.Domain/Ambulance.Coordination.Domain.csproj
+Project `src\Ambulance.Coordination.Domain\Ambulance.Coordination.Domain.csproj` added to the solution.
+
+> dotnet sln Ambulance.Coordination.sln add src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj
+Project `src\Ambulance.Coordination.Infrastructure\Ambulance.Coordination.Infrastructure.csproj` added to the solution.
+
+> dotnet sln Ambulance.Coordination.sln add tests/Ambulance.Coordination.UnitTests/Ambulance.Coordination.UnitTests.csproj
+Project `tests\Ambulance.Coordination.UnitTests\Ambulance.Coordination.UnitTests.csproj` added to the solution.
+
+> dotnet add src/Ambulance.Coordination.Application/Ambulance.Coordination.Application.csproj reference src/Ambulance.Coordination.Domain/Ambulance.Coordination.Domain.csproj
+Reference `..\Ambulance.Coordination.Domain\Ambulance.Coordination.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj reference src/Ambulance.Coordination.Application/Ambulance.Coordination.Application.csproj
+Reference `..\Ambulance.Coordination.Application\Ambulance.Coordination.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj reference src/Ambulance.Coordination.Domain/Ambulance.Coordination.Domain.csproj
+Reference `..\Ambulance.Coordination.Domain\Ambulance.Coordination.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Coordination.Api/Ambulance.Coordination.Api.csproj reference src/Ambulance.Coordination.Application/Ambulance.Coordination.Application.csproj
+Reference `..\Ambulance.Coordination.Application\Ambulance.Coordination.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Coordination.Api/Ambulance.Coordination.Api.csproj reference src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj
+Reference `..\Ambulance.Coordination.Infrastructure\Ambulance.Coordination.Infrastructure.csproj` added to the project.
+
+> dotnet add tests/Ambulance.Coordination.UnitTests/Ambulance.Coordination.UnitTests.csproj reference src/Ambulance.Coordination.Domain/Ambulance.Coordination.Domain.csproj
+Reference `..\..\src\Ambulance.Coordination.Domain\Ambulance.Coordination.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' into project 'src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\coordination-api\src\Ambulance.Coordination.Infrastructure\Ambulance.Coordination.Infrastructure.csproj'.
+
+> dotnet add src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite' into project 'src/Ambulance.Coordination.Infrastructure/Ambulance.Coordination.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL.NetTopologySuite' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\coordination-api\src\Ambulance.Coordination.Infrastructure\Ambulance.Coordination.Infrastructure.csproj'.
+
+> dotnet new sln --name Ambulance.Operations --format sln
+The template "Solution File" was created successfully.
+
+
+> dotnet new webapi --name Ambulance.Operations.Api --output src/Ambulance.Operations.Api --framework net10.0 --no-restore
+The template "ASP.NET Core Web API" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Operations.Application --output src/Ambulance.Operations.Application --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Operations.Domain --output src/Ambulance.Operations.Domain --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new classlib --name Ambulance.Operations.Infrastructure --output src/Ambulance.Operations.Infrastructure --framework net10.0 --no-restore
+The template "Class Library" was created successfully.
+
+
+> dotnet new xunit --name Ambulance.Operations.UnitTests --output tests/Ambulance.Operations.UnitTests --framework net10.0 --no-restore
+The template "xUnit Test Project" was created successfully.
+
+
+> dotnet sln Ambulance.Operations.sln add src/Ambulance.Operations.Api/Ambulance.Operations.Api.csproj
+Project `src\Ambulance.Operations.Api\Ambulance.Operations.Api.csproj` added to the solution.
+
+> dotnet sln Ambulance.Operations.sln add src/Ambulance.Operations.Application/Ambulance.Operations.Application.csproj
+Project `src\Ambulance.Operations.Application\Ambulance.Operations.Application.csproj` added to the solution.
+
+> dotnet sln Ambulance.Operations.sln add src/Ambulance.Operations.Domain/Ambulance.Operations.Domain.csproj
+Project `src\Ambulance.Operations.Domain\Ambulance.Operations.Domain.csproj` added to the solution.
+
+> dotnet sln Ambulance.Operations.sln add src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj
+Project `src\Ambulance.Operations.Infrastructure\Ambulance.Operations.Infrastructure.csproj` added to the solution.
+
+> dotnet sln Ambulance.Operations.sln add tests/Ambulance.Operations.UnitTests/Ambulance.Operations.UnitTests.csproj
+Project `tests\Ambulance.Operations.UnitTests\Ambulance.Operations.UnitTests.csproj` added to the solution.
+
+> dotnet add src/Ambulance.Operations.Application/Ambulance.Operations.Application.csproj reference src/Ambulance.Operations.Domain/Ambulance.Operations.Domain.csproj
+Reference `..\Ambulance.Operations.Domain\Ambulance.Operations.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj reference src/Ambulance.Operations.Application/Ambulance.Operations.Application.csproj
+Reference `..\Ambulance.Operations.Application\Ambulance.Operations.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj reference src/Ambulance.Operations.Domain/Ambulance.Operations.Domain.csproj
+Reference `..\Ambulance.Operations.Domain\Ambulance.Operations.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Operations.Api/Ambulance.Operations.Api.csproj reference src/Ambulance.Operations.Application/Ambulance.Operations.Application.csproj
+Reference `..\Ambulance.Operations.Application\Ambulance.Operations.Application.csproj` added to the project.
+
+> dotnet add src/Ambulance.Operations.Api/Ambulance.Operations.Api.csproj reference src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj
+Reference `..\Ambulance.Operations.Infrastructure\Ambulance.Operations.Infrastructure.csproj` added to the project.
+
+> dotnet add tests/Ambulance.Operations.UnitTests/Ambulance.Operations.UnitTests.csproj reference src/Ambulance.Operations.Domain/Ambulance.Operations.Domain.csproj
+Reference `..\..\src\Ambulance.Operations.Domain\Ambulance.Operations.Domain.csproj` added to the project.
+
+> dotnet add src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj package Npgsql.EntityFrameworkCore.PostgreSQL --version 10.0.3 --no-restore
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' into project 'src/Ambulance.Operations.Infrastructure/Ambulance.Operations.Infrastructure.csproj'.
+warn : --no-restore|-n flag was used. No compatibility check will be done and the added package reference will be unconditional.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' version '10.0.3' added to file 'D:\kathir\namaste\ambulance-network\backend\operations-api\src\Ambulance.Operations.Infrastructure\Ambulance.Operations.Infrastructure.csproj'.
+
+> dotnet new sln --name Ambulance.Coordination.Worker --format sln
+The template "Solution File" was created successfully.
+
+
+> dotnet new worker --name Ambulance.Coordination.Worker --output src/Ambulance.Coordination.Worker --framework net10.0 --no-restore
+The template "Worker Service" was created successfully.
+
+
+> dotnet sln Ambulance.Coordination.Worker.sln add src/Ambulance.Coordination.Worker/Ambulance.Coordination.Worker.csproj
+Project `src\Ambulance.Coordination.Worker\Ambulance.Coordination.Worker.csproj` added to the solution.
+
+> dotnet add src/Ambulance.Coordination.Worker/Ambulance.Coordination.Worker.csproj reference D:\kathir\namaste\ambulance-network\backend\coordination-api\src\Ambulance.Coordination.Application\Ambulance.Coordination.Application.csproj
+Reference `..\..\..\coordination-api\src\Ambulance.Coordination.Application\Ambulance.Coordination.Application.csproj` added to the project.
+
+> dotnet restore D:\kathir\namaste\ambulance-network\backend\accounts-api\Ambulance.Accounts.sln
+  Determining projects to restore...
+  Restored D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Domain\Ambulance.Accounts.Domain.csproj (in 292 ms).
+  Restored D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Application\Ambulance.Accounts.Application.csproj (in 312 ms).
+D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Api\Ambulance.Accounts.Api.csproj : error NU1903: Warning As Error: Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc [D:\kathir\namaste\ambulance-network\backend\accounts-api\Ambulance.Accounts.sln]
+  Restored D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Infrastructure\Ambulance.Accounts.Infrastructure.csproj (in 3.07 sec).
+  Failed to restore D:\kathir\namaste\ambulance-network\backend\accounts-api\src\Ambulance.Accounts.Api\Ambulance.Accounts.Api.csproj (in 3.01 sec).
+  Restored D:\kathir\namaste\ambulance-network\backend\accounts-api\tests\Ambulance.Accounts.UnitTests\Ambulance.Accounts.UnitTests.csproj (in 6.37 sec).
+file:///D:/kathir/namaste/ambulance-network/tools/complete-scaffold.mjs:11
+  if (result.error || result.status !== 0) throw result.error ?? new Error(`${command} failed`);
+                                                                 ^
+
+Error: node failed
+    at run (file:///D:/kathir/namaste/ambulance-network/tools/complete-scaffold.mjs:11:66)
+    at file:///D:/kathir/namaste/ambulance-network/tools/complete-scaffold.mjs:16:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3

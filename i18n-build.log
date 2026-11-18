@@ -1,0 +1,40 @@
+
+> ambulance-network@0.0.0 build:public
+> ng build public-mobile --configuration production
+
+> Building...
+√ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-URNGJ4UZ.js    | main          | 446.58 kB |               112.35 kB
+chunk-BwKuaZ-X.js   | -             |  39.18 kB |                13.43 kB
+styles-IISSEXUR.css | styles        |  15.21 kB |                 3.35 kB
+chunk-4eimcmyn.js   | -             |   2.65 kB |                 1.04 kB
+chunk-TmdwHrdN.js   | -             | 727 bytes |               727 bytes
+
+                    | Initial total | 504.35 kB |               130.90 kB
+
+Lazy chunk files    | Names         |  Raw size | Estimated transfer size
+chunk-BBzwFVEi.js   | p-CGPlqk2U    |   4.86 kB |                 1.95 kB
+chunk-Cy-1wlBl.js   | p-BAId-lif    |   1.65 kB |               751 bytes
+chunk-1WgjXSTw.js   | p-BmVRXR1y    | 933 bytes |               933 bytes
+chunk-E5ORIHCd.js   | p-CvJCRpUX    | 645 bytes |               645 bytes
+chunk-CpKPVfP0.js   | p-BjZLJLiN    | 482 bytes |               482 bytes
+chunk-DVFV3xr6.js   | p-Cu22S_Bl    | 156 bytes |               156 bytes
+chunk-T1it_9eb.js   | p-D7-vHX0A    | 135 bytes |               135 bytes
+chunk-4RGRIPWB.js   | p-D0YpjgON    | 127 bytes |               127 bytes
+chunk-CzH_dlxd.js   | p-BbKlaMtT    | 110 bytes |               110 bytes
+chunk-DDALGKCk.js   | p-DJGnlsxd    | 102 bytes |               102 bytes
+
+Application bundle generation complete. [4.954 seconds] - 2026-11-18T04:25:10.268Z
+
+▲ [WARNING] bundle initial exceeded maximum budget. Budget 500.00 kB was not met by 4.34 kB with a total of 504.35 kB.
+
+
+▲ [WARNING] apps/public-mobile/src/app/entry/entry.page.scss exceeded maximum budget. Budget 4.00 kB was not met by 3.30 kB with a total of 7.30 kB.
+
+
+▲ [WARNING] apps/public-mobile/src/app/auth/auth.page.scss exceeded maximum budget. Budget 4.00 kB was not met by 1.37 kB with a total of 5.37 kB.
+
+
+Output location: D:\kathir\namaste\ambulance-network\dist\public-mobile
+
