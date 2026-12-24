@@ -7,6 +7,25 @@
   --an-bg: #f7fafb;
   --an-border: #dce6ea;
   --an-text-muted: #4e6470;
+  /* Supporting palette used by the public booking screens. Feature styles must use these, not raw colours. */
+  --an-page-bg: #ecf1f4;
+  --an-shell-bg: #f6fafa;
+  --an-text-soft: #4c6078;
+  --an-on-strong: #ffffff;
+  --an-primary-strong: #006367;
+  --an-primary-soft: #e0f3f4;
+  --an-info-soft: #e2efff;
+  --an-note-bg: #f1f4f4;
+  --an-control-border: #7b8d99;
+  --an-error: #a51d22;
+  --an-error-soft: #faeded;
+  --an-warning: #a86510;
+  --an-warning-soft: #fdf4e5;
+  --an-success: #177a56;
+  --an-success-soft: #e6f5f0;
+  --an-backdrop: rgba(16, 38, 59, 0.45);
+  --an-shadow-card: 0 2px 3px rgba(0, 0, 0, 0.03);
+  --an-shadow-header: 0 1px 8px rgba(0, 0, 0, 0.04);
   --an-radius: 12px;
   --an-focus-ring: 0 0 0 3px rgba(5, 126, 131, 0.25);
   --an-font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;

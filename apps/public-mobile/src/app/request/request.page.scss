@@ -1,0 +1,6 @@
+:host { height:100%; } ion-content { --background:var(--an-page-bg); }
+.shell { max-width:430px; min-height:100%; margin:auto; background:var(--an-shell-bg); color:var(--an-navy); }
+header { display:flex; align-items:center; gap:8px; min-height:64px; padding:env(safe-area-inset-top) 16px 0; box-shadow:var(--an-shadow-header); } header strong { font-size:18px; font-weight:600; } .back { margin-left:-8px; }
+main { display:flex; flex-direction:column; gap:16px; padding:16px 16px max(32px,env(safe-area-inset-bottom)); }
+h1 { margin:0; font-size:20px; line-height:1.4; font-weight:700; } .status { border-top:4px solid var(--an-primary-strong); } .status.good { border-color:var(--an-success); }
+.provider { display:flex; flex-direction:column; gap:4px; padding-top:12px; border-top:1px solid var(--an-border); } .provider strong { font-size:14px; } .provider p { font-size:13px; }

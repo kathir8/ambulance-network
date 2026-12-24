@@ -35,9 +35,8 @@ test('PUB-05 preserves four distinct journey choices without submitting a bookin
   for (const [name, value] of choices) {
     await page.getByRole('button', { name: new RegExp(name.replace('/', '\\/')) }).click();
     await expect(page).toHaveURL(new RegExp(`/private/booking-for\\?journey=${value}$`));
-    // Future screens stay blank; no invented booking success page.
+    await expect(page.getByRole('heading', { name: 'Who is this booking for?' })).toBeVisible();
     await expect(page.locator('.journey-shell')).toBeHidden();
-    await expect(page.locator('ion-router-outlet > .ion-page').last()).toHaveText('');
     await page.goBack();
     await expect(page.getByRole('heading', { name: 'How can we help you today?' })).toBeVisible();
   }

@@ -1,0 +1,17 @@
+:host { display:block; }
+h2,p { margin:0; } h2 { font-size:16px; line-height:1.4; font-weight:600; } p { color:var(--an-text-soft); font-size:14px; line-height:1.6; }
+section { display:flex; flex-direction:column; gap:14px; }
+.card { background:var(--an-surface); border-radius:var(--an-radius); padding:16px; box-shadow:var(--an-shadow-card); display:flex; flex-direction:column; gap:12px; min-width:0; overflow-wrap:anywhere; }
+.caption { font-size:12px; line-height:1.5; }
+.note { display:flex; gap:10px; align-items:flex-start; padding:14px; border-radius:var(--an-radius); background:var(--an-note-bg); font-size:12px; line-height:1.6; color:var(--an-text-soft); }
+.note an-icon { width:20px; height:20px; color:var(--an-primary-strong); }
+.warning { padding:14px; border-radius:var(--an-radius); border-left:4px solid var(--an-warning); background:var(--an-warning-soft); color:var(--an-navy); font-size:13px; line-height:1.6; }
+.error { color:var(--an-error); font-size:13px; line-height:1.5; }
+.alert { padding:14px; border-radius:var(--an-radius); background:var(--an-error-soft); color:var(--an-navy); display:flex; flex-direction:column; gap:10px; font-size:13px; line-height:1.6; } .alert strong { font-size:14px; }
+.outline { border:1px solid var(--an-primary-strong) !important; color:var(--an-primary-strong) !important; }
+.row { display:flex; justify-content:space-between; align-items:center; gap:12px; } .row h2 { min-width:0; } .row button { flex-shrink:0; white-space:nowrap; }
+.tag { align-self:flex-start; padding:3px 10px; border-radius:30px; font-size:11px; font-weight:600; line-height:1.5; background:var(--an-note-bg); color:var(--an-text-soft); } .tag.good { background:var(--an-success-soft); color:var(--an-navy); }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:12px; } @media(max-width:350px) { .two { grid-template-columns:1fr; } }
+.check { display:flex; gap:12px; align-items:flex-start; font-size:14px; line-height:1.6; cursor:pointer; } .check input { width:22px; height:22px; margin:0; flex-shrink:0; accent-color:var(--an-primary-strong); }
+dl { margin:0; display:flex; flex-direction:column; gap:8px; } dt { font-size:12px; color:var(--an-text-soft); } dd { margin:2px 0 0; font-size:14px; line-height:1.5; white-space:pre-line; }
+.calls { display:flex; gap:10px; flex-wrap:wrap; } .calls a { flex:1; min-width:120px; }

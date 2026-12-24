@@ -59,7 +59,11 @@ export class AuthPage {
     await this.perform(async () => {
       try { await this.auth.verify(this.digits().join('')); }
       finally { this.digits.set(Array<string>(6).fill('')); }
-      if (this.router.url === '/private/otp') await this.router.navigateByUrl(this.auth.intendedRoute);
+      if (this.router.url === '/private/otp') {
+        const target = this.auth.intendedRoute;
+        this.auth.intendedRoute = '/private/journey';
+        await this.router.navigateByUrl(target);
+      }
     });
   }
   async resend(): Promise<void> {

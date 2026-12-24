@@ -4,6 +4,7 @@
     <main>
       <section class="welcome"><span class="badge"><i></i>{{ locale.text('journey.network') }}</span><h1>{{ locale.text('journey.welcome') }}</h1><p>{{ locale.text('journey.intro') }}</p></section>
       <an-emergency-help />
+      @if (request.pendingKey()) { <section class="pending" role="status"><h2>{{ locale.text('journey.pendingTitle') }}</h2><p class="caption">{{ locale.text('journey.pendingText') }}</p><button type="button" anButton variant="secondary" [disabled]="checking()" (click)="checkPending()">{{ locale.text(checking() ? 'booking.submit.checking' : 'booking.submit.checkAgain') }}</button></section> }
       <section aria-labelledby="journey-title"><h2 id="journey-title">{{ locale.text('journey.bookPrivate') }}</h2><p class="caption">{{ locale.text('journey.selectType') }}</p>
         <div class="choices">@for (choice of choices; track choice.id) {
           <an-choice-card [label]="locale.text(choice.label)" [description]="locale.text(choice.description)" [tag]="locale.text(choice.tag)" [tone]="choice.tone" (chosen)="select(choice.id)"><an-icon cardIcon [name]="choice.icon" /></an-choice-card>

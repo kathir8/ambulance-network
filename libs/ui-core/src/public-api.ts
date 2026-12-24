@@ -6,3 +6,6 @@ export * from './lib/controls/an-textarea.component';
 export * from './lib/controls/an-select.component';
 export * from './lib/controls/an-checkbox.component';
 export * from './lib/controls/an-radio-group.component';
+export * from './lib/controls/an-number-stepper.component';
+export * from './lib/controls/an-option-list.component';
+export * from './lib/controls/an-field.component';

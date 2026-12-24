@@ -27,3 +27,9 @@ export class LocaleService {
     return value.replace(/\{(\w+)\}/g, (match, name: string) => String(params[name] ?? match));
   }
 }
+
+/** Component helper: `readonly t = injectText();` then `t('key', { count: 2 })` in the template. */
+export function injectText(): (key: TranslationKey, params?: TranslationParams) => string {
+  const locale = inject(LocaleService);
+  return (key, params) => locale.text(key, params);
+}
